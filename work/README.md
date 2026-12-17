@@ -46,3 +46,6 @@ This is a staging implementation. Do not merge until all 35 original files are u
 2. Replace each disabled review media button with a working HTML img (alt text, width/height, lazy loading) or video (controls, preload none, poster). Use direct permanent paths; do not load all video data at once. Bind the lightbox to the actual asset URL. Remove the review input and notice and noindex only after checking all assets and mobile behavior. Add self canonical and sitemap entry for the gallery.
 3. Verify production main remains unchanged until all content is complete. Preserve homepage and existing blog URLs, canonical, robots, verification, favicon and redirect.
 4. Confirm permission to showcase client materials; review old promotional claims as historical creative samples.
+
+## Simplified preview upload (original filenames)
+Upload the 35 saved originals from the Library to the single folder `work/media/` on this branch, keeping the filenames exactly as saved (no rename or conversion required for preview). The preview checks image/video response types and automatically shows the uploaded files. The original-size assets are for preview; optimize the public version and verify playback before merging. The production main branch remains unchanged.
