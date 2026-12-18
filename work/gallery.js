@@ -22,6 +22,7 @@ if(gallery&&viewer){
    if(isVideo){media.controls=true;media.preload="metadata";media.playsInline=true;media.poster=link.dataset.poster;media.setAttribute("aria-label",c.dataset.title);}else{media.alt=c.dataset.title;}
    media.src=link.href;
    title.textContent=c.dataset.title;slot.replaceChildren(media);viewer.showModal();
+   if(isVideo){const playback=media.play();if(playback&&typeof playback.catch==="function")playback.catch(()=>{});}
   });
  });
  close.addEventListener("click",()=>viewer.close());

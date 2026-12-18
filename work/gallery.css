@@ -48,3 +48,33 @@ body:has(.work-viewer[open]){overflow:hidden}
 @media(max-width:950px){.work-grid{gap:13px}.reel-grid{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 42px)/4);grid-template-columns:none;overflow-x:auto;scroll-snap-type:x proximity;padding:0 0 9px;gap:14px;scrollbar-width:thin;scrollbar-color:#a9b8af transparent}.reel-grid .work-card{scroll-snap-align:start}.work-card-copy{padding:10px 12px 13px}}
 @media(max-width:680px){.work-section{padding-top:45px;padding-bottom:45px}.work-intro{margin-bottom:23px}.work-group{padding:19px 0 24px}.work-group-head{align-items:flex-start;gap:9px;margin-bottom:14px}.work-group-head h3{font-size:1.2rem}.work-group-head p{font-size:.78rem}.work-expand{font-size:.75rem;padding:6px 8px}.work-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.work-card-copy{padding:10px;min-height:66px}.work-card-copy h4{font-size:.86rem}.work-card-copy p{font-size:.7rem}.work-logos .work-card-copy{min-height:49px}.work-media.logos img{inset:6px;width:calc(100% - 12px);height:calc(100% - 12px)}.reel-grid{grid-auto-columns:calc((100% - 24px)/2.15);gap:12px}.reel-grid .work-card-copy h4{font-size:.83rem}.work-play{width:38px;height:38px;font-size:13px}.work-foot{align-items:flex-start;flex-direction:column;gap:10px}}
 @media(prefers-reduced-motion:reduce){.work-card{transition:none}}
+
+/* Comfortable touch targets and media-specific mobile layout */
+.reel-swipe-hint{display:none}
+.work-expand{min-height:44px}
+.work-close{width:44px;height:44px}
+.reel-grid:focus-visible{outline:3px solid #b96931;outline-offset:3px}
+@media(max-width:950px){
+  .reel-swipe-hint{display:flex;align-items:center;gap:8px;margin:-5px 0 12px;color:var(--teal);font-size:.8rem;font-weight:650}
+  .reel-grid{scroll-snap-type:x mandatory;overscroll-behavior-inline:contain}
+}
+@media(max-width:680px){
+  .work-section{padding-top:36px;padding-bottom:36px}
+  .work-group-head{align-items:center}
+  .work-expand{font-size:.77rem;padding:8px 10px}
+  .work-grid{gap:12px}
+  .work-media.posters{aspect-ratio:1/1;background:#fbfaf7}
+  .work-card-copy{padding:11px;min-height:72px}
+  .work-card-copy h4{font-size:.9rem;line-height:1.35}
+  .work-card-copy p{font-size:.75rem}
+  .work-media.logos{background:#fff}
+  .reel-grid{grid-auto-columns:calc((100% - 12px)/1.8);gap:12px;padding-bottom:12px}
+  .reel-grid .work-card-copy{padding:10px 1px 0}
+  .reel-grid .work-card-copy h4{font-size:.88rem}
+  .work-play{width:46px;height:46px;font-size:16px}
+  .work-viewer{max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px)}
+  .work-view-head{padding:10px 12px}
+  .work-view-media{padding:6px}
+  .work-view-media img,.work-view-media video{max-height:calc(100dvh - 100px)}
+  .work-view-media video{width:min(410px,calc(100vw - 48px))}
+}
