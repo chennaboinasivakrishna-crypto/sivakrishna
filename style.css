@@ -12,3 +12,28 @@
 @media(max-width:950px){.hero{gap:28px;padding-top:55px;padding-bottom:60px}.header nav{gap:15px}.portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.about-grid,.why-grid{gap:30px}.hero-pillars{gap:8px}}
 @media(max-width:680px){.wrap{padding-left:20px;padding-right:20px}.header{padding:16px 20px;align-items:flex-start;gap:14px}.header nav{gap:8px 13px;font-size:.76rem}.nav-button{padding:5px 8px}.hero{grid-template-columns:1fr;gap:28px;padding-top:42px;padding-bottom:48px}.hero h1{font-size:clamp(2.8rem,11vw,4.2rem)}.hero-visual{padding:20px}.hero-illustration{margin-top:22px}.section{padding-top:45px;padding-bottom:45px}.section-title,.results-heading,.process-head,.portfolio-note{flex-direction:column;align-items:flex-start}.about-grid,.why-grid,.contact-panel{grid-template-columns:1fr;gap:24px}.skill-grid{grid-template-columns:1fr}.skill-card{min-height:0;padding:20px}.portfolio-grid{gap:10px}.project-art{height:106px;padding:11px}.project-art>span{font-size:.56rem}.project-art>b{font-size:2rem;left:11px}.project-art svg{width:75px;height:75px}.project-info{padding:12px;gap:4px}.project-info h3{font-size:.93rem}.project-info p{font-size:.76rem}.results{padding:42px 0}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-panel{padding:23px}.footer{flex-wrap:wrap;gap:12px}.footer p{flex-basis:70%}.footer small{margin-left:auto}.hero-pillars small{font-size:.66rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* Personal profile and modern search expertise */
+.profile-hero{grid-template-columns:minmax(0,1.13fr) minmax(0,.87fr);gap:clamp(35px,6vw,78px);align-items:center;padding-top:55px;padding-bottom:62px}
+.profile-hero .eyebrow{margin-bottom:24px}
+.profile-greeting{font:650 1.4rem/1.3 var(--display);color:var(--muted);margin-bottom:9px}
+.profile-hero h1{font-size:clamp(3.05rem,6.05vw,5rem);line-height:1.04;letter-spacing:-.068em;max-width:100%;overflow-wrap:break-word}
+.profile-hero .hero-subtitle{font-size:clamp(1.55rem,3vw,2.15rem);letter-spacing:-.035em;line-height:1.2;margin:20px 0 16px}
+.profile-hero .lead{line-height:1.75;max-width:510px}
+.profile-hero .actions{margin-top:25px}
+.profile-experience{margin-top:28px;border-top:1px solid var(--line);padding-top:16px;max-width:510px;font-size:.91rem;line-height:1.5;color:var(--muted)}
+.profile-experience strong{font:750 1.12rem var(--display);color:var(--text);margin-right:5px}
+.profile-portrait{position:relative;width:100%;max-width:430px;aspect-ratio:4/5;justify-self:end;overflow:hidden;background:#000;border-radius:12px;box-shadow:0 12px 34px #192b3010}
+.profile-portrait img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 50%;display:block}
+.search-focus{padding-top:46px;padding-bottom:56px}
+.search-focus .section-title{margin-bottom:24px}
+.search-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.search-card{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:26px 24px 24px;min-width:0;display:flex;flex-direction:column}
+.search-card:nth-child(2),.search-card:nth-child(3){background:#e9eee7;border-color:#d5e0d6}
+.search-card h3{color:var(--teal);font:800 clamp(2.15rem,4vw,3rem)/1 var(--display);letter-spacing:-.06em;margin-bottom:10px}
+.search-card .search-full{color:var(--text);font-weight:700;font-size:1rem;line-height:1.45;margin-bottom:11px;min-height:2.9em}
+.search-card p:not(.search-full){font-size:.93rem;line-height:1.72}
+.search-note{font-size:.82rem;margin-top:15px;line-height:1.5}
+.results .metrics h3{margin-top:0}
+@media(max-width:950px){.profile-hero{gap:32px;padding-top:48px;padding-bottom:48px}.profile-hero h1{font-size:clamp(2.8rem,5.6vw,4.25rem)}.search-card{padding:20px 18px}.search-card .search-full{font-size:.93rem}}
+@media(max-width:680px){.profile-hero{grid-template-columns:1fr;gap:30px;padding-top:36px;padding-bottom:38px}.profile-hero .eyebrow{margin-bottom:17px;font-size:.65rem}.profile-greeting{font-size:1.15rem}.profile-hero h1{font-size:clamp(2.8rem,11.3vw,4rem);letter-spacing:-.065em}.profile-hero .hero-subtitle{margin:16px 0 12px}.profile-hero .lead{font-size:.98rem}.profile-experience{margin-top:22px;padding-top:12px}.profile-portrait{justify-self:center;max-width:355px;aspect-ratio:4/5}.search-focus{padding-top:37px;padding-bottom:42px}.search-grid{grid-template-columns:1fr;gap:10px}.search-card{padding:20px}.search-card .search-full{min-height:0;margin-bottom:8px}.search-card h3{font-size:2.15rem;margin-bottom:6px}.search-note{font-size:.77rem}}
