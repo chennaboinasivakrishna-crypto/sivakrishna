@@ -78,3 +78,33 @@ body:has(.work-viewer[open]){overflow:hidden}
   .work-view-media img,.work-view-media video{max-height:calc(100dvh - 100px)}
   .work-view-media video{width:min(410px,calc(100vw - 48px))}
 }
+
+/* Phone-first poster/logo carousels match the existing video swipe row. */
+.work-swipe-hint{display:none}
+@media(max-width:680px){
+  #work .poster-grid:not(.mobile-grid-view),#work .logo-grid:not(.mobile-grid-view){
+    display:grid;
+    grid-template-columns:none;
+    grid-auto-flow:column;
+    grid-auto-columns:calc((100% - 12px)/1.8);
+    gap:12px;
+    align-items:stretch;
+    overflow-x:auto;
+    scroll-snap-type:x mandatory;
+    overscroll-behavior-inline:contain;
+    padding:2px 0 12px;
+    scrollbar-width:thin;
+    scrollbar-color:#a9b8af transparent;
+    min-width:0;
+  }
+  #work .poster-grid:not(.mobile-grid-view) .work-card,#work .logo-grid:not(.mobile-grid-view) .work-card{
+    scroll-snap-align:start;
+    min-width:0;
+  }
+  #work .poster-grid:focus-visible,#work .logo-grid:focus-visible{outline:3px solid #b96931;outline-offset:3px}
+  #work .work-swipe-hint:not([hidden]){
+    display:flex;align-items:center;gap:7px;
+    margin:-4px 0 11px;color:var(--teal);font-size:.8rem;font-weight:650;
+  }
+  #work .work-grid.mobile-grid-view{grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible}
+}
