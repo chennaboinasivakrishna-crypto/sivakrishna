@@ -1,2 +1,22 @@
-"use strict";const tiles=[...document.querySelectorAll(".tile")],viewer=document.querySelector("#viewer"),slot=document.querySelector("#view-media"),status=document.querySelector("#file-status"),local=new Map();let active=null;function setMedia(tile,url){const b=tile.querySelector(".media"),video=tile.dataset.kind==="videos",el=document.createElement(video?"video":"img");if(video){el.preload="none";el.muted=true;el.playsInline=true;el.setAttribute("aria-hidden","true");el.src=url;}else{el.alt=tile.querySelector("h3").textContent;el.loading="lazy";el.decoding="async";el.src=url;}b.replaceChildren(el);b.disabled=false;b.onclick=()=>{active=b;const v=document.createElement(video?"video":"img");v.src=url;if(video){v.controls=true;v.preload="metadata";v.playsInline=true;}else v.alt=tile.querySelector("h3").textContent;slot.replaceChildren(v);document.querySelector("#view-title").textContent=tile.querySelector("h3").textContent;viewer.showModal();};}document.querySelectorAll("[data-filter]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("[data-filter]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));document.querySelectorAll(".collection").forEach(s=>s.hidden=b.dataset.filter!=="all"&&s.dataset.kind!==b.dataset.filter);}));document.querySelector(".close").addEventListener("click",()=>viewer.close());viewer.addEventListener("click",e=>{if(e.target===viewer)viewer.close();});viewer.addEventListener("close",()=>{slot.replaceChildren();active?.focus();});document.querySelector("#local-files").addEventListener("change",e=>{for(const f of e.target.files){const tile=tiles.find(t=>t.dataset.original.toLowerCase()===f.name.toLowerCase()||t.dataset.path.split("/").pop()===f.name);if(!tile)continue;if(local.has(tile))URL.revokeObjectURL(local.get(tile));const url=URL.createObjectURL(f);local.set(tile,url);setMedia(tile,url);}status.textContent=local.size+" original files loaded locally. Use the saved Library filenames.";});window.addEventListener("pagehide",()=>{for(const url of local.values())URL.revokeObjectURL(url);});
-for(const t of tiles){if(t.dataset.uploaded)setMedia(t,t.dataset.uploaded);}async function loadUploaded(){const pending=tiles.filter(t=>!t.dataset.uploaded);const results=await Promise.allSettled(pending.map(async t=>{const url="/work/media/"+encodeURIComponent(t.dataset.original);const res=await fetch(url,{method:"HEAD",cache:"no-store"});if(!res.ok||!(res.headers.get("content-type")||"").startsWith(t.dataset.kind==="videos"?"video/":"image/"))return false;if(!local.has(t))setMedia(t,url);return true;}));const n=tiles.filter(t=>t.dataset.uploaded).length+results.filter(x=>x.status==="fulfilled"&&x.value).length;document.querySelector("#review-heading").textContent="Gallery preview — "+n+" media files linked";}loadUploaded();
+"use strict";
+const tiles=[...document.querySelectorAll(".tile")],viewer=document.querySelector("#viewer"),slot=document.querySelector("#view-media");
+let active=null;
+for(const tile of tiles){
+ const button=tile.querySelector(".media"),title=tile.querySelector("h3").textContent;
+ button.addEventListener("click",()=>{
+  active=button;
+  const isVideo=tile.dataset.kind==="videos",media=document.createElement(isVideo?"video":"img");
+  if(isVideo){media.controls=true;media.preload="metadata";media.playsInline=true;media.poster=tile.dataset.poster;media.setAttribute("aria-label",title);}else{media.alt=title;}
+  media.src=tile.dataset.uploaded;
+  slot.replaceChildren(media);
+  document.querySelector("#view-title").textContent=title;
+  viewer.showModal();
+ });
+}
+document.querySelectorAll("[data-filter]").forEach(button=>button.addEventListener("click",()=>{
+ document.querySelectorAll("[data-filter]").forEach(x=>x.setAttribute("aria-pressed",String(x===button)));
+ document.querySelectorAll(".collection").forEach(s=>s.hidden=button.dataset.filter!=="all"&&s.dataset.kind!==button.dataset.filter);
+}));
+document.querySelector(".close").addEventListener("click",()=>viewer.close());
+viewer.addEventListener("click",e=>{if(e.target===viewer)viewer.close();});
+viewer.addEventListener("close",()=>{slot.querySelector("video")?.pause();slot.replaceChildren();active?.focus();});

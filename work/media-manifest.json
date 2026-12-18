@@ -4,14 +4,16 @@
     "brand": "SR Digital Agency",
     "title": "OTT App Promotion",
     "original": "OTT App Promotion.jpg",
-    "path": "/work/media/sr-digital-agency/ott-app-promotion.webp"
+    "path": "/work/media/sr-digital-agency/ott-app-promotion.webp",
+    "uploaded_path": "/work/media/sr-digital-agency/ott-app-promotion.webp"
   },
   {
     "kind": "posters",
     "brand": "SR Digital Agency",
     "title": "Digital Marketing Services",
     "original": "Digital Marketing Services.jpg",
-    "path": "/work/media/sr-digital-agency/digital-marketing-services.webp"
+    "path": "/work/media/sr-digital-agency/digital-marketing-services.webp",
+    "uploaded_path": "/work/media/sr-digital-agency/digital-marketing-services.webp"
   },
   {
     "kind": "posters",
@@ -72,7 +74,8 @@
     "brand": "SR Digital Agency",
     "title": "Raksha Bandhan",
     "original": "Raksha Bandhan.webp",
-    "path": "/work/media/sr-digital-agency/raksha-bandhan.webp"
+    "path": "/work/media/sr-digital-agency/raksha-bandhan.webp",
+    "uploaded_path": "/work/media/sr-digital-agency/raksha-bandhan.webp"
   },
   {
     "kind": "posters",
@@ -196,14 +199,16 @@
     "brand": "Public Event Designs",
     "title": "Pension Distribution",
     "original": "Pension Distribution.webp",
-    "path": "/work/media/public-events/pension-distribution.webp"
+    "path": "/work/media/public-events/pension-distribution.webp",
+    "uploaded_path": "/work/media/public-events/pension-distribution.webp"
   },
   {
     "kind": "posters",
     "brand": "Public Event Designs",
     "title": "Pawan Kalyan Birthday",
     "original": "Pawan Kalyan Birthday.webp",
-    "path": "/work/media/public-events/pawan-kalyan-birthday.webp"
+    "path": "/work/media/public-events/pawan-kalyan-birthday.webp",
+    "uploaded_path": "/work/media/public-events/pawan-kalyan-birthday.webp"
   },
   {
     "kind": "logos",
@@ -246,49 +251,61 @@
     "brand": "Brand Identity",
     "title": "U Space Interiors",
     "original": "U Space Interiors.jpg",
-    "path": "/work/media/logos/u-space-interiors.webp"
+    "path": "/work/media/logos/u-space-interiors.webp",
+    "uploaded_path": "/work/media/logos/u-space-interiors.webp"
   },
   {
     "kind": "logos",
     "brand": "Brand Identity",
     "title": "SR Digital Agency",
     "original": "SR Digital Agency.png",
-    "path": "/work/media/logos/sr-digital-agency.webp"
+    "path": "/work/media/logos/sr-digital-agency.webp",
+    "uploaded_path": "/work/media/logos/sr-digital-agency.webp"
   },
   {
     "kind": "videos",
     "brand": "Video Editing & Reels",
     "title": "DevOps Master Program",
     "original": "DevOps Master Program.mp4",
-    "path": "/work/media/videos/devops-master-program.mp4"
+    "path": "/work/media/videos/devops-master-program.mp4",
+    "uploaded_path": "/work/media/videos/devops-master-program.mp4",
+    "poster": "/work/media/videos/devops-master-program.webp"
   },
   {
     "kind": "videos",
     "brand": "Video Editing & Reels",
     "title": "Okay - Reel",
     "original": "Okay - Reel.mp4",
-    "path": "/work/media/videos/okay-reel.mp4"
+    "path": "/work/media/videos/okay-reel.mp4",
+    "uploaded_path": "/work/media/videos/okay-reel.mp4",
+    "poster": "/work/media/videos/okay-reel.webp"
   },
   {
     "kind": "videos",
     "brand": "Video Editing & Reels",
     "title": "Generative AI Explainer",
     "original": "Generative AI Explainer.mp4",
-    "path": "/work/media/videos/generative-ai-explainer.mp4"
+    "path": "/work/media/videos/generative-ai-explainer.mp4",
+    "uploaded_path": "/work/media/videos/generative-ai-explainer.mp4",
+    "poster": "/work/media/videos/generative-ai-explainer.webp"
   },
   {
     "kind": "videos",
     "brand": "Video Editing & Reels",
     "title": "SR Digital Agency - Brand Promotion",
     "original": "SR Digital Agency - Brand Promotion.mp4",
-    "path": "/work/media/videos/sr-digital-agency-brand-promotion.mp4"
+    "path": "/work/media/videos/sr-digital-agency-brand-promotion.mp4",
+    "uploaded_path": "/work/media/videos/sr-digital-agency-brand-promotion.mp4",
+    "poster": "/work/media/videos/sr-digital-agency-brand-promotion.webp"
   },
   {
     "kind": "videos",
     "brand": "Video Editing & Reels",
     "title": "Without vs With Digital Marketing",
     "original": "Without vs With Digital Marketing.mp4",
-    "path": "/work/media/videos/without-vs-with-digital-marketing.mp4"
+    "path": "/work/media/videos/without-vs-with-digital-marketing.mp4",
+    "uploaded_path": "/work/media/videos/without-vs-with-digital-marketing.mp4",
+    "poster": "/work/media/videos/without-vs-with-digital-marketing.webp"
   },
   {
     "kind": "posters",
