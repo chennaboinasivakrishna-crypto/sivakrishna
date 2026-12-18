@@ -3,22 +3,16 @@ const gallery=document.querySelector("[data-work-gallery]");
 const viewer=document.querySelector("#work-viewer");
 if(gallery&&viewer){
  const cards=[...gallery.querySelectorAll(".work-card")];
- const filters=[...gallery.querySelectorAll("[data-category-filter]")];
- const more=gallery.querySelector(".work-more"),status=gallery.querySelector(".work-result"),toolbar=gallery.querySelector(".work-toolbar");
  const slot=viewer.querySelector(".work-view-media"),title=viewer.querySelector("#work-view-title"),close=viewer.querySelector(".work-close");
- const batchSize=8;let category="all",visibleLimit=batchSize,active=null;
- function render(){
-  const matching=cards.filter(c=>category==="all"||c.dataset.category===category);
-  const shown=new Set(matching.slice(0,visibleLimit));cards.forEach(c=>c.hidden=!shown.has(c));
-  const count=shown.size;
-  status.textContent="Showing "+count+" of "+matching.length;
-  more.hidden=count===matching.length;
-  more.textContent="Show more work ("+(matching.length-count)+") ↓";
-  filters.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.categoryFilter===category)));
- }
- toolbar.hidden=false;render();
- filters.forEach(b=>b.addEventListener("click",()=>{category=b.dataset.categoryFilter;visibleLimit=batchSize;render();}));
- more.addEventListener("click",()=>{const oldLimit=visibleLimit;visibleLimit+=batchSize;render();if(more.hidden){const matching=cards.filter(c=>category==="all"||c.dataset.category===category);matching[oldLimit]?.querySelector("a").focus({preventScroll:true});}});
+ let active=null;
+ gallery.querySelectorAll("[data-work-group]").forEach(group=>{
+  const grid=group.querySelector("[data-limit]"),button=group.querySelector(".work-expand"),items=[...grid.querySelectorAll(".work-card")],limit=Number(grid.dataset.limit);
+  if(items.length<=limit)return;
+  let expanded=false;
+  function render(){items.forEach((c,i)=>c.hidden=!expanded&&i>=limit);button.setAttribute("aria-expanded",String(expanded));button.textContent=expanded?"Show fewer ↑":"View all "+items.length+" ↗";}
+  button.hidden=false;render();
+  button.addEventListener("click",()=>{expanded=!expanded;render();});
+ });
  cards.forEach(c=>{
   const link=c.querySelector(".work-media");
   link.addEventListener("click",e=>{
