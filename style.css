@@ -56,29 +56,29 @@
   .header.nav-enhanced .nav-toggle[aria-expanded="true"]+#site-nav{display:grid}
   .header.nav-enhanced #site-nav a{padding:10px 12px;justify-content:flex-start;min-height:44px;font-size:.92rem}
   .header.nav-enhanced #site-nav .nav-button{justify-content:center;margin-top:4px;background:var(--teal);color:#fff;border-radius:8px}
-  .profile-hero{grid-template-columns:minmax(0,1fr) minmax(104px,37%);grid-template-areas:"eyebrow eyebrow" "intro portrait" "subtitle subtitle" "lead lead" "actions actions" "experience experience";column-gap:15px;row-gap:15px;padding-top:25px;padding-bottom:32px;align-items:center}
+  .profile-hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"eyebrow" "intro" "subtitle" "portrait" "experience" "lead" "actions";gap:12px;padding-top:25px;padding-bottom:32px;align-items:start}
   .profile-hero .hero-copy{display:contents}
-  .profile-hero .eyebrow{grid-area:eyebrow;margin:0;font-size:.65rem;letter-spacing:.085em}
+  .profile-hero .eyebrow{grid-area:eyebrow;margin:0 0 3px;font-size:.68rem;letter-spacing:.075em}
   .profile-intro{grid-area:intro;min-width:0}
-  .profile-greeting{font-size:1rem;margin:0 0 7px}
-  .profile-hero h1{font-size:clamp(1.85rem,8.5vw,2.6rem);line-height:1.06;letter-spacing:-.055em;overflow-wrap:normal}
-  .profile-portrait{grid-area:portrait;width:100%;max-width:173px;aspect-ratio:4/5;justify-self:end;border-radius:12px;box-shadow:0 8px 24px #192b3015}
-  .profile-portrait img{object-position:50% 41%}
-  .profile-hero .hero-subtitle{grid-area:subtitle;font-size:clamp(1.5rem,5.9vw,1.9rem);margin:0;line-height:1.15}
-  .profile-hero .lead{grid-area:lead;font-size:.95rem;line-height:1.65;max-width:none}
-  .profile-hero .actions{grid-area:actions;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:9px;margin:1px 0}
-  .profile-hero .actions .btn{min-width:0;min-height:48px;padding:10px 6px;text-align:center;line-height:1.3;font-size:.82rem}
-  .profile-experience{grid-area:experience;margin:1px 0 0;padding-top:14px;font-size:.85rem;max-width:none}
-  .profile-experience strong{font-size:1rem}
+  .profile-greeting{font-size:1rem;margin:0 0 5px}
+  .profile-hero h1{font-size:clamp(2rem,9.2vw,2.9rem);line-height:1.08;letter-spacing:-.055em;overflow-wrap:normal}
+  .profile-portrait{grid-area:portrait;width:100%;max-width:none;max-height:350px;aspect-ratio:4/3;justify-self:stretch;border-radius:14px;margin:4px 0 1px;box-shadow:0 8px 24px #192b3015}
+  .profile-portrait img{object-position:50% 25%}
+  .profile-hero .hero-subtitle{grid-area:subtitle;font-size:clamp(1.35rem,5.8vw,1.75rem);margin:-4px 0 2px;line-height:1.2}
+  .profile-hero .lead{grid-area:lead;font-size:.96rem;line-height:1.65;max-width:none;margin:1px 0 2px}
+  .profile-hero .actions{grid-area:actions;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:10px;margin:1px 0}
+  .profile-hero .actions .btn{min-width:0;min-height:50px;padding:10px 8px;text-align:center;line-height:1.3;font-size:.85rem;border-radius:8px}
+  .profile-experience{grid-area:experience;margin:0;padding:5px 0 5px 11px;border-top:0;border-left:2px solid var(--teal);font-size:.88rem;max-width:none;line-height:1.55}
+  .profile-experience strong{font-size:1.04rem;color:var(--teal)}
   .section{padding-top:36px;padding-bottom:36px}
   .section-kicker{margin-bottom:16px}
   .section-title{gap:15px;margin-bottom:20px}
   .search-focus{padding-top:32px;padding-bottom:36px}
   .search-focus .section-title{margin-bottom:18px}
-  .search-card{display:grid;grid-template-columns:58px minmax(0,1fr);column-gap:13px;row-gap:6px;align-items:start;padding:17px 15px}
-  .search-card h3{grid-row:1/3;font-size:1.75rem;margin:1px 0 0}
+  .search-card{display:grid;grid-template-columns:58px minmax(0,1fr);column-gap:13px;row-gap:10px;align-items:center;padding:17px 16px}
+  .search-card h3{grid-row:1;font-size:1.75rem;margin:0}
   .search-card .search-full{grid-column:2;min-height:0;margin:0;font-size:.92rem}
-  .search-card p:not(.search-full){grid-column:2;font-size:.87rem;line-height:1.55}
+  .search-card p:not(.search-full){grid-column:1/-1;font-size:.92rem;line-height:1.6}
   .skill-card{padding:17px;gap:8px}
   .contact-copy,.contact-list,.contact-panel>*{min-width:0}
   .contact-panel a{overflow-wrap:anywhere}
@@ -86,8 +86,8 @@
 @media(max-width:350px){
   .wrap{padding-left:16px;padding-right:16px}
   .header{padding-left:16px;padding-right:16px}
-  .profile-hero{column-gap:12px}
-  .profile-hero h1{font-size:1.8rem}
+  .profile-hero{gap:10px}
+  .profile-hero h1{font-size:2rem}
   .profile-hero .eyebrow{font-size:.61rem}
   .search-card{grid-template-columns:50px minmax(0,1fr);column-gap:10px;padding:15px 12px}
   .search-card h3{font-size:1.55rem}
