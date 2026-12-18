@@ -95,7 +95,7 @@
 
 /* Services: documentary imagery, detailed deliverables and responsive cards */
 #skills .skill-grid{gap:18px}
-#skills .skill-card{padding:0;gap:0;min-height:0;min-width:0;overflow:hidden;border-radius:12px;background:#fff;border:2px solid #86a79c;box-shadow:0 3px 10px #192b3009;transition:border-color .24s ease,box-shadow .24s ease,transform .24s ease}
+#skills .skill-card{padding:0;gap:0;min-height:0;min-width:0;overflow:hidden;border-radius:12px;background:#fff;border:2px solid #b9ac99;box-shadow:0 3px 10px #78634a10;transition:border-color .24s ease,box-shadow .24s ease,transform .24s ease}
 #skills .skill-visual{overflow:hidden;aspect-ratio:16/9;background:#edf0ee}
 #skills .skill-visual img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
 #skills .skill-copy{padding:20px 22px;display:flex;flex:1;flex-direction:column;gap:9px;min-width:0}
@@ -105,7 +105,7 @@
 #skills .skill-details li{display:flex;align-items:baseline;gap:7px;font-size:.79rem;line-height:1.45;color:#385956;font-weight:600}
 #skills .skill-details li::before{content:"";width:5px;height:5px;flex:0 0 5px;border-radius:50%;background:#398477;align-self:center}
 @media(hover:hover) and (pointer:fine){
-  #skills .skill-card:hover{transform:translateY(-4px);border-color:#176b60;box-shadow:0 10px 28px #176b601c}
+  #skills .skill-card:hover{transform:translateY(-4px);border-color:#927457;box-shadow:0 10px 28px #78634a20}
   #skills .skill-card:hover img{transform:scale(1.035)}
 }
 @media(max-width:680px){
