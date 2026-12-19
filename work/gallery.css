@@ -116,3 +116,33 @@ body:has(.work-viewer[open]){overflow:hidden}
   #work .work-swipe-arrow:focus-visible{outline:2px solid #b96931;outline-offset:2px}
   #work .work-grid.mobile-grid-view{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible}
 }
+
+/* Editorial portfolio archive — one accessible link, responsive spacing. */
+#work .work-foot{align-items:stretch;flex-direction:column;gap:16px}
+#work .work-archive-card{
+  display:flex;align-items:center;justify-content:space-between;gap:18px;
+  padding:21px 24px;background:#F0EEE7;border:1px solid #CFCEC5;
+  border-radius:12px;color:#192B30;text-decoration:none;
+  transition:background .2s,border-color .2s;
+}
+#work .work-archive-copy{min-width:0;display:flex;flex-direction:column;gap:6px}
+#work .work-archive-label{color:#176B60;font-size:.68rem;font-weight:750;letter-spacing:.1em}
+#work .work-archive-copy h3{font:750 clamp(1.2rem,2.2vw,1.55rem)/1.25 var(--display);letter-spacing:-.03em;color:#192B30}
+#work .work-archive-copy p{font-size:.86rem;line-height:1.5;color:#53635F}
+#work .work-archive-arrow{
+  display:grid;place-items:center;flex:0 0 48px;width:48px;height:48px;
+  border-radius:50%;background:#173B38;color:#fff;font-size:1.55rem;line-height:1;
+}
+#work .work-archive-card:focus-visible{outline:3px solid #176B60;outline-offset:3px}
+@media(hover:hover) and (pointer:fine){
+  #work .work-archive-card:hover{background:#E8EDE5;border-color:#97ABA0}
+}
+@media(max-width:680px){
+  #work .work-foot{gap:13px}
+  #work .work-archive-card{padding:17px 15px;gap:12px;border-radius:10px}
+  #work .work-archive-copy{gap:5px}
+  #work .work-archive-copy h3{font-size:1.1rem}
+  #work .work-archive-copy p{font-size:.8rem}
+  #work .work-archive-arrow{flex-basis:42px;width:42px;height:42px;font-size:1.35rem}
+}
+@media(prefers-reduced-motion:reduce){#work .work-archive-card{transition:none}}
