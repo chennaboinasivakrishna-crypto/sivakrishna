@@ -417,3 +417,23 @@
 @media(hover:hover) and (pointer:fine){
   #why-work-with-me .approach-item:hover{background:#254B45}
 }
+
+/* About Me: compact, accessible mobile disclosure; desktop stays unchanged. */
+#about .about-mobile-summary,#about .about-more{display:none}
+@media(max-width:680px){
+  #about.section{padding-top:26px;padding-bottom:27px}
+  #about .section-kicker{margin-bottom:11px}
+  #about .about-grid{gap:12px}
+  #about .about-grid h2{font-size:clamp(1.65rem,7.1vw,1.95rem);line-height:1.16}
+  #about .body-copy{font-size:.9rem;line-height:1.6;margin-bottom:11px}
+  #about[data-about-enhanced] .about-mobile-summary{display:block;font-size:.91rem;line-height:1.57;margin:0}
+  #about[data-about-enhanced] .about-more:not([hidden]){
+    display:inline-flex;align-items:center;gap:7px;min-height:44px;
+    border:0;background:transparent;padding:0;color:var(--teal);cursor:pointer;font-weight:750;font-size:.83rem
+  }
+  #about .about-more span{font-size:1.15rem;line-height:1}
+  #about .about-more:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:3px}
+  #about[data-about-enhanced][data-about-expanded="false"] #about-full-copy{display:none}
+  #about[data-about-enhanced][data-about-expanded="true"] #about-full-copy{margin-top:4px}
+  #about .ticks{margin-top:9px;padding-top:11px;border-top:1px solid var(--line);gap:5px;font-size:.81rem;line-height:1.4}
+}

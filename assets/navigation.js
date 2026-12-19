@@ -18,3 +18,20 @@ if(siteHeader&&menuButton&&siteNav){
  if(mobile.addEventListener)mobile.addEventListener("change",reset);
  else mobile.addListener(reset);
 }
+
+/* Mobile About disclosure, with full copy visible on desktop or without JS. */
+const aboutSection=document.querySelector("#about");
+const aboutMore=aboutSection?.querySelector(".about-more");
+const aboutFull=aboutSection?.querySelector("#about-full-copy");
+if(aboutSection&&aboutMore&&aboutFull){
+ const setAboutOpen=open=>{
+  aboutSection.dataset.aboutExpanded=String(open);
+  aboutMore.setAttribute("aria-expanded",String(open));
+  aboutMore.firstChild.nodeValue=open?"Read less ":"Read more ";
+  aboutMore.querySelector("span").textContent=open?"−":"+";
+ };
+ aboutSection.dataset.aboutEnhanced="";
+ aboutMore.hidden=false;
+ setAboutOpen(false);
+ aboutMore.addEventListener("click",()=>setAboutOpen(aboutMore.getAttribute("aria-expanded")!=="true"));
+}
