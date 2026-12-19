@@ -12,17 +12,39 @@ if(gallery&&viewer){
   const items=[...grid.querySelectorAll(".work-card")],limit=Number(grid.dataset.limit);
   if(items.length<=limit)return;
   const heading=group.querySelector("h3")?.textContent?.trim()||"Designs";
-  const hint=document.createElement("p");
-  hint.className="work-swipe-hint";
-  hint.textContent="Swipe to explore all "+items.length+" →";
-  hint.hidden=true;
-  grid.before(hint);
+  const controls=document.createElement("div");
+  controls.className="work-swipe-controls";
+  controls.hidden=true;
+  const hint=document.createElement("span");
+  hint.textContent="Swipe to explore";
+  const arrows=document.createElement("div");
+  arrows.className="work-swipe-arrows";
+  const prev=document.createElement("button"), next=document.createElement("button");
+  [prev,next].forEach((arrow,i)=>{
+   arrow.type="button";arrow.className="work-swipe-arrow";
+   arrow.textContent=i?"→":"←";
+   arrow.setAttribute("aria-label",(i?"Next ":"Previous ")+heading);
+   arrow.setAttribute("aria-controls",grid.id);
+   arrows.append(arrow);
+  });
+  controls.append(hint,arrows);grid.before(controls);
+  function updateArrows(){
+   prev.disabled=grid.scrollLeft<=2;
+   next.disabled=grid.scrollLeft+grid.clientWidth>=grid.scrollWidth-2;
+  }
+  function slide(direction){
+   const step=items[0].getBoundingClientRect().width+12;
+   grid.scrollBy({left:direction*step,behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+  }
+  prev.addEventListener("click",()=>slide(-1));
+  next.addEventListener("click",()=>slide(1));
+  grid.addEventListener("scroll",updateArrows,{passive:true});
   let expanded=false,gridView=false;
   function render(){
    const mobile=compact.matches;
    button.hidden=false;
    grid.classList.toggle("mobile-grid-view",mobile&&gridView);
-   hint.hidden=!mobile||gridView;
+   controls.hidden=!mobile||gridView;
    if(mobile){
     items.forEach(c=>c.hidden=false);
     button.removeAttribute("aria-expanded");
@@ -33,6 +55,7 @@ if(gallery&&viewer){
      grid.tabIndex=0;
      grid.setAttribute("role","region");
      grid.setAttribute("aria-label",heading+" — horizontal gallery");
+     requestAnimationFrame(updateArrows);
     }else{
      grid.removeAttribute("tabindex");grid.removeAttribute("role");grid.removeAttribute("aria-label");
     }

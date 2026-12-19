@@ -79,14 +79,12 @@ body:has(.work-viewer[open]){overflow:hidden}
   .work-view-media video{width:min(410px,calc(100vw - 48px))}
 }
 
-/* Phone-first poster/logo carousels match the existing video swipe row. */
-.work-swipe-hint{display:none}
+/* Swipe rows on small screens, with visible touch/keyboard controls. */
+.work-swipe-controls{display:none}
 @media(max-width:680px){
   #work .poster-grid:not(.mobile-grid-view),#work .logo-grid:not(.mobile-grid-view){
-    display:grid;
-    grid-template-columns:none;
-    grid-auto-flow:column;
-    grid-auto-columns:calc((100% - 12px)/1.8);
+    display:flex;
+    flex-wrap:nowrap;
     gap:12px;
     align-items:stretch;
     overflow-x:auto;
@@ -95,16 +93,26 @@ body:has(.work-viewer[open]){overflow:hidden}
     padding:2px 0 12px;
     scrollbar-width:thin;
     scrollbar-color:#a9b8af transparent;
-    min-width:0;
+    width:100%;min-width:0;max-width:100%;
   }
   #work .poster-grid:not(.mobile-grid-view) .work-card,#work .logo-grid:not(.mobile-grid-view) .work-card{
+    flex:0 0 calc((100% - 12px)/1.8);
     scroll-snap-align:start;
+    scroll-snap-stop:always;
     min-width:0;
   }
   #work .poster-grid:focus-visible,#work .logo-grid:focus-visible{outline:3px solid #b96931;outline-offset:3px}
-  #work .work-swipe-hint:not([hidden]){
-    display:flex;align-items:center;gap:7px;
-    margin:-4px 0 11px;color:var(--teal);font-size:.8rem;font-weight:650;
+  #work .work-swipe-controls:not([hidden]){
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    margin:-3px 0 10px;color:var(--muted);font-size:.8rem;font-weight:650;
   }
-  #work .work-grid.mobile-grid-view{grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible}
+  #work .work-swipe-arrows{display:flex;align-items:center;gap:6px}
+  #work .work-swipe-arrow{
+    display:grid;place-items:center;width:38px;height:38px;
+    border:1px solid #cbcfc4;border-radius:8px;background:var(--panel);
+    color:var(--teal);font-size:1.2rem;line-height:1;cursor:pointer
+  }
+  #work .work-swipe-arrow:disabled{opacity:.4;cursor:default}
+  #work .work-swipe-arrow:focus-visible{outline:2px solid #b96931;outline-offset:2px}
+  #work .work-grid.mobile-grid-view{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible}
 }
