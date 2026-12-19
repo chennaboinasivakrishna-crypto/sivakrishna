@@ -393,3 +393,27 @@
   #home.profile-hero .profile-experience{font-size:.73rem}
   #home.profile-hero h1{font-size:1.8rem}
 }
+
+/* Deep Forest — scoped to the strategy section only. */
+#why-work-with-me.approach-section.wrap{
+  max-width:none;
+  background:#173B38;
+  border-top-color:#173B38;
+  color:#F7F8F4;
+}
+#why-work-with-me .approach-grid{
+  max-width:1128px;
+  margin-inline:auto;
+}
+#why-work-with-me .section-kicker{color:#B4D9C4}
+#why-work-with-me #approach-heading{color:#F7F8F4}
+#why-work-with-me #approach-heading span{color:#B4D9C4}
+#why-work-with-me .approach-lead,
+#why-work-with-me .approach-copy p{color:#DCE8E1}
+#why-work-with-me .approach-copy h3{color:#F7F8F4}
+#why-work-with-me .approach-items,
+#why-work-with-me .approach-item{border-color:#52736C}
+#why-work-with-me .approach-visual{border-color:#719088}
+@media(hover:hover) and (pointer:fine){
+  #why-work-with-me .approach-item:hover{background:#254B45}
+}
