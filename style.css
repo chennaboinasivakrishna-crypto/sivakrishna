@@ -95,8 +95,8 @@
 
 /* Services: documentary imagery, detailed deliverables and responsive cards */
 #skills .skill-grid{gap:18px}
-#skills .skill-card{padding:0;gap:0;min-height:0;min-width:0;overflow:hidden;border-radius:12px;background:#fff;border:2px solid var(--card-outline);box-shadow:var(--card-shadow);transition:border-color .24s ease,box-shadow .24s ease,transform .24s ease}
-#skills .skill-visual{overflow:hidden;aspect-ratio:16/9;background:#edf0ee}
+#skills .skill-card{padding:0;gap:0;min-height:0;min-width:0;overflow:hidden;border-radius:12px;background:#fff;border:1px solid #d4d1c7;box-shadow:0 4px 14px #252c2410;transition:border-color .24s ease,box-shadow .24s ease,transform .24s ease}
+#skills .skill-visual{overflow:hidden;aspect-ratio:3/2;background:#eeeae1}
 #skills .skill-visual img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
 #skills .skill-copy{padding:20px 22px;display:flex;flex:1;flex-direction:column;gap:9px;min-width:0}
 #skills .skill-copy h3{font-size:1.08rem;line-height:1.35;letter-spacing:-.025em;color:var(--text)}
@@ -108,19 +108,22 @@
   #skills .skill-card:hover{transform:translateY(-4px);border-color:var(--card-hover);box-shadow:0 10px 28px #192b3014}
   #skills .skill-card:hover img{transform:scale(1.035)}
 }
+/* Compact two-column service cards on phones; maintain readable copy. */
 @media(max-width:680px){
-  #skills .skill-grid{grid-template-columns:minmax(0,1fr);gap:16px}
-  #skills .skill-card{display:flex;flex-direction:column}
-  #skills .skill-visual{aspect-ratio:2/1;max-height:215px}
-  #skills .skill-copy{padding:16px 17px;gap:8px}
-  #skills .skill-copy h3{font-size:1.05rem;line-height:1.35}
-  #skills .skill-copy p{font-size:.89rem;line-height:1.6}
-  #skills .skill-details{margin-top:4px;padding-top:11px;gap:7px 12px}
-  #skills .skill-details li{font-size:.78rem;line-height:1.45}
+  #skills .skill-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:stretch}
+  #skills .skill-card{display:flex;flex-direction:column;border-radius:10px}
+  #skills .skill-visual{aspect-ratio:4/3;max-height:none}
+  #skills .skill-copy{padding:12px 11px 13px;gap:7px}
+  #skills .skill-copy h3{font-size:clamp(.86rem,3.6vw,1.03rem);line-height:1.35;overflow-wrap:break-word}
+  #skills .skill-copy p{font-size:clamp(.77rem,3.2vw,.88rem);line-height:1.55;overflow-wrap:break-word}
+  #skills .skill-details{margin-top:auto;padding-top:9px;gap:5px;flex-direction:column}
+  #skills .skill-details li{font-size:clamp(.72rem,3vw,.8rem);line-height:1.42;font-weight:600;gap:5px;overflow-wrap:break-word}
+  #skills .skill-details li::before{width:4px;height:4px;flex-basis:4px}
 }
 @media(max-width:350px){
-  #skills .skill-copy{padding:14px}
-  #skills .skill-visual{aspect-ratio:16/9}
+  #skills .skill-grid{gap:9px}
+  #skills .skill-copy{padding:10px 9px 11px}
+  #skills .skill-visual{aspect-ratio:4/3}
 }
 @media(prefers-reduced-motion:reduce){
   #skills .skill-card,#skills .skill-visual img{transition:none}
