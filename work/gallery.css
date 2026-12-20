@@ -154,33 +154,22 @@ body:has(.work-viewer[open]){overflow:hidden}
 }
 @media(prefers-reduced-motion:reduce){#work .work-archive-card,#work .work-archive-action{transition:none}}
 
-/* Portfolio archive: subtle one-time reveal and purposeful interaction. */
+/* One clear animation: a warm light sweep behind the card content. */
+#work .work-archive-card{position:relative;overflow:hidden;isolation:isolate}
+#work .work-archive-copy,#work .work-archive-action{position:relative;z-index:1}
 @media(prefers-reduced-motion:no-preference){
-  #work .work-archive-card{
-    transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;
+  #work .work-archive-card::before{
+    content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+    background:linear-gradient(108deg,transparent 20%,rgba(255,252,242,.24) 35%,rgba(255,255,255,.92) 48%,rgba(255,252,242,.36) 57%,transparent 72%);
+    transform:translateX(-110%);opacity:0;
   }
-  #work .work-archive-card.archive-revealed{
-    animation:archiveReveal .62s cubic-bezier(.2,.7,.24,1);
+  #work .work-archive-card.archive-sweep::before{
+    animation:archiveLightSweep 1.48s cubic-bezier(.35,.04,.45,.98) 3;
   }
-  #work .work-archive-action{transition:background .22s ease,transform .18s ease}
-  #work .work-archive-arrow{display:inline-block;transition:transform .25s ease}
-  @keyframes archiveReveal{
-    from{opacity:.55;transform:translateY(12px)}
-    to{opacity:1;transform:translateY(0)}
-  }
-  @media(hover:hover) and (pointer:fine){
-    #work .work-archive-card:hover{
-      transform:translateY(-3px);
-      border-color:#BCA381;
-      box-shadow:0 8px 23px #4c392b16;
-    }
-    #work .work-archive-card:hover .work-archive-arrow,
-    #work .work-archive-card:focus-visible .work-archive-arrow{transform:translate(3px,-3px)}
-  }
-  #work .work-archive-card:active .work-archive-action{transform:scale(.97)}
-}
-@media(prefers-reduced-motion:reduce){
-  #work .work-archive-card,#work .work-archive-action,#work .work-archive-arrow{
-    transition:none;animation:none;transform:none;
+  @keyframes archiveLightSweep{
+    0%{opacity:0;transform:translateX(-110%)}
+    12%{opacity:1}
+    82%{opacity:1}
+    100%{opacity:0;transform:translateX(110%)}
   }
 }

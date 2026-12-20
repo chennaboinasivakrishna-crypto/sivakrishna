@@ -91,16 +91,16 @@ if(gallery&&viewer){
  viewer.addEventListener("close",()=>{slot.querySelector("video")?.pause();slot.replaceChildren();active?.focus();});
 }
 
-/* Reveal the archive once when it enters the viewport; content always stays accessible. */
+/* Run the archive light sweep once when the card is clearly in view. */
 const archiveCards=document.querySelectorAll("#work .work-archive-card");
 if(archiveCards.length&&"IntersectionObserver" in window&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
  const archiveObserver=new IntersectionObserver((entries,observer)=>{
   entries.forEach(entry=>{
-   if(entry.isIntersecting){
-    entry.target.classList.add("archive-revealed");
+   if(entry.isIntersecting&&entry.intersectionRatio>=0.35){
+    entry.target.classList.add("archive-sweep");
     observer.unobserve(entry.target);
    }
   });
- },{threshold:0.18});
+ },{threshold:0.35});
  archiveCards.forEach(card=>archiveObserver.observe(card));
 }
