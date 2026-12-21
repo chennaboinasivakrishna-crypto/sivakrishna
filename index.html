@@ -117,199 +117,132 @@
 @media(prefers-reduced-motion:reduce){.portfolio-home #search .expert-card{transition:none;transform:none!important}}
 </style>
 <style id="compact-source-design">
-/* Compact warm-neutral source panel with individual color accents and a connected path. */
-.portfolio-home #seo-resources.section{
-  padding-block:25px;
-}
+/* Simple, colorful resource section. Real links and mobile disclosures are unchanged. */
+.portfolio-home #seo-resources.section{padding-block:26px}
 .portfolio-home #seo-resources .source-editorial{
-  display:grid;grid-template-columns:minmax(0,1fr) minmax(215px,max-content);
-  position:relative;align-items:center;gap:15px 24px;padding:17px 20px;
-  background:linear-gradient(112deg,#fffbf5,#f9ecdd);border:1px solid #e1cdb9;border-radius:12px;
-  box-shadow:none;overflow:visible;
-}
-.portfolio-home #seo-resources .source-editorial .section-title{
-  display:block;padding:0;margin:0;border:0;min-width:0;
-}
-.portfolio-home #seo-resources .section-title h2{
-  font-size:clamp(1.42rem,2.2vw,1.8rem);line-height:1.2;
-  letter-spacing:-.035em;color:#203a37;
-}
-.portfolio-home #seo-resources .section-title h2 span{color:#91471f}
-.portfolio-home #seo-resources .section-title p{
-  margin:6px 0 0;color:#63564b;font-size:.83rem;line-height:1.45;max-width:620px;
-}
-.portfolio-home #seo-resources .resource-disclosure{
-  min-width:0;border:1px solid #d6a981;border-radius:9px;
-  background:#fffcf8;box-shadow:none;overflow:hidden;
-}
-.portfolio-home #seo-resources .resource-disclosure summary{
-  min-height:46px;padding:8px 12px;gap:10px;color:#67381e;
-  font-size:.85rem;font-weight:700;background:#fff7ed;
-  transition:background .15s;
-}
-.portfolio-home #seo-resources .source-summary-label{gap:9px;min-width:0;line-height:1.3}
-.portfolio-home #seo-resources .source-count{
-  width:26px;height:26px;flex:0 0 26px;border-radius:6px;
-  background:#f4cba8;color:#703913;font-size:.9rem;
-}
-.portfolio-home #seo-resources .source-summary-action{
-  width:24px;height:24px;flex:0 0 24px;border:0;
-  background:transparent;color:#91471f;font-size:1.32rem;
-}
-.portfolio-home #seo-resources .resource-disclosure[open]{grid-column:1/-1}
-.portfolio-home #seo-resources .resource-disclosure[open] summary{border-bottom:1px solid #e9cfb7;background:#fff1e2}
-.portfolio-home #seo-resources .resource-disclosure>div{padding:12px}
-.portfolio-home #seo-resources .resources-grid{gap:8px}
-.portfolio-home #seo-resources .resource-link{
-  grid-template-columns:34px minmax(0,1fr) 16px;gap:10px;padding:10px;
-  border-color:#ead8c8;border-radius:8px;background:#fffdf9;
-}
-.portfolio-home #seo-resources .resource-icon{
-  width:34px;height:34px;border-radius:7px;font-size:.64rem;
-  color:#88451d;background:#f7e0c9;border-color:#ebd1b6;
-}
-.portfolio-home #seo-resources .resource-title{font-size:.87rem;line-height:1.35}
-.portfolio-home #seo-resources .resource-detail{font-size:.77rem;line-height:1.45;margin:3px 0}
-.portfolio-home #seo-resources .resource-domain{font-size:.69rem;color:#81502c;margin-top:2px}
-.portfolio-home #seo-resources .resource-arrow{font-size:.95rem;color:#a05228}
-.portfolio-home #seo-resources .link-approach{border-top-color:#ead2bc;padding:14px 0 8px;margin-top:10px}
-.portfolio-home #seo-resources .link-approach>div{border-left-color:#d7a57c}
-.portfolio-home #seo-resources .link-approach strong{font-size:.83rem}
-.portfolio-home #seo-resources .link-approach p{font-size:.76rem}
-.portfolio-home #seo-resources .resource-foot{font-size:.74rem;margin-top:8px}
-@media(hover:hover) and (pointer:fine){
-  .portfolio-home #seo-resources .resource-disclosure summary:hover{background:#fce5ce}
-  .portfolio-home #seo-resources .resource-link:hover{border-color:#d8b08d;box-shadow:0 3px 9px #77502a0a;transform:none}
-}
-@media(max-width:680px){
-  .portfolio-home #seo-resources.section{padding-block:18px}
-  .portfolio-home #seo-resources .source-editorial{
-    grid-template-columns:minmax(0,1fr);padding:12px;gap:11px;border-radius:10px;
-  }
-  .portfolio-home #seo-resources .source-editorial .section-title{margin:0;padding:0}
-  .portfolio-home #seo-resources .section-title h2{font-size:clamp(1.24rem,5.4vw,1.48rem);line-height:1.2}
-  .portfolio-home #seo-resources .section-title p{font-size:.79rem;line-height:1.45;margin-top:5px}
-  .portfolio-home #seo-resources .resource-disclosure summary{min-height:44px;padding:7px 10px;font-size:.82rem;gap:8px}
-  .portfolio-home #seo-resources .source-summary-label{gap:8px}
-  .portfolio-home #seo-resources .source-count{width:24px;height:24px;flex-basis:24px;font-size:.84rem}
-  .portfolio-home #seo-resources .source-summary-action{width:23px;height:23px;flex-basis:23px;font-size:1.18rem}
-  .portfolio-home #seo-resources .resource-disclosure>div{padding:7px}
-  .portfolio-home #seo-resources .resources-grid{grid-template-columns:minmax(0,1fr);gap:6px}
-  .portfolio-home #seo-resources .resource-link{grid-template-columns:28px minmax(0,1fr) 12px;min-height:52px;padding:8px 7px;gap:7px}
-  .portfolio-home #seo-resources .resource-icon{width:28px;height:28px;font-size:.53rem}
-  .portfolio-home #seo-resources .resource-title{font-size:.79rem}
-  .portfolio-home #seo-resources .resource-detail{font-size:.74rem}
-  .portfolio-home #seo-resources .resource-domain{font-size:.65rem;line-height:1.35}
-  .portfolio-home #seo-resources .source-read-more:not([hidden]){
-    background:#fff0df;color:#713b1c;border-color:#e2c3a7;min-height:44px;
-    margin-top:8px;padding:7px 9px;font-size:.76rem;
-  }
-}
-@media(prefers-reduced-motion:reduce){.portfolio-home #seo-resources .resource-disclosure summary{transition:none}}
-
-/* Slim, decorative three-part progress accent: never adds panel height. */
-.portfolio-home #seo-resources .source-editorial::before,
-.portfolio-home #seo-resources .source-editorial::after{
-  content:"";position:absolute;left:20px;right:20px;bottom:3px;height:2px;
-  pointer-events:none;border-radius:3px;
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,max-content);
+  align-items:center;gap:16px 24px;padding:20px 0;position:relative;
+  background:transparent;border:0;border-top:1px solid #deded8;border-bottom:1px solid #deded8;
+  border-radius:0;box-shadow:none;overflow:visible
 }
 .portfolio-home #seo-resources .source-editorial::before{
-  background:linear-gradient(90deg,#efd6bf 0 32%,transparent 32% 34%,#dbe7d9 34% 66%,transparent 66% 68%,#dae6ee 68% 100%);
+  content:"";position:absolute;left:0;top:-2px;width:96px;height:3px;border-radius:3px;
+  background:linear-gradient(90deg,#245ac5 0 25%,#7042bf 25% 50%,#13805a 50% 75%,#bf6518 75% 100%)
 }
-.portfolio-home #seo-resources .source-editorial::after{
-  background:linear-gradient(90deg,#d99760 0 32%,transparent 32% 34%,#83a382 34% 66%,transparent 66% 68%,#7299b0 68% 100%);
+.portfolio-home #seo-resources .source-editorial .section-title{display:block;padding:0;margin:0;border:0;min-width:0}
+.portfolio-home #seo-resources .section-title h2{font-size:clamp(1.55rem,2.5vw,1.95rem);line-height:1.2;letter-spacing:-.04em;color:#202b38}
+.portfolio-home #seo-resources .section-title h2 span{color:#235ca4}
+.portfolio-home #seo-resources .section-title p{margin:7px 0 0;color:#59616d;font-size:.86rem;line-height:1.5;max-width:610px}
+.portfolio-home #seo-resources .resource-disclosure{min-width:0;background:#fff;border:1px solid #d9dfe7;border-radius:10px;box-shadow:none;overflow:hidden}
+.portfolio-home #seo-resources .resource-disclosure summary{
+  min-height:50px;padding:10px 13px;gap:12px;color:#25344c;background:#fff;font-size:.88rem;font-weight:750;
+  cursor:pointer;transition:background .2s;border:0
 }
-.portfolio-home #seo-resources .source-editorial[data-source-motion="ready"]::after{clip-path:inset(0 100% 0 0)}
-.portfolio-home #seo-resources .source-editorial[data-source-motion="play"]::after{animation:sourceAccentSequence 1.6s ease-in-out both}
-@keyframes sourceAccentSequence{
-  0%{clip-path:inset(0 100% 0 0)}
-  28%,36%{clip-path:inset(0 68% 0 0)}
-  63%,71%{clip-path:inset(0 34% 0 0)}
-  100%{clip-path:inset(0 0 0 0)}
-}
-@media(max-width:680px){
-  .portfolio-home #seo-resources .source-editorial::before,
-  .portfolio-home #seo-resources .source-editorial::after{left:12px;right:12px}
-}
-@media(prefers-reduced-motion:reduce){
-  .portfolio-home #seo-resources .source-editorial[data-source-motion]::after{animation:none;clip-path:none}
-}
-
-/* Eight individual card tones; neutral titles and readable descriptions. */
-.portfolio-home #seo-resources .resource-link:nth-child(1){--source-wash:#fff1e4;--source-fill:#f6d8bd;--source-edge:#e7c8ae;--source-accent:#b66b35;--source-ink:#82441f}
-.portfolio-home #seo-resources .resource-link:nth-child(2){--source-wash:#edf4f8;--source-fill:#d9e8f0;--source-edge:#c5d8e3;--source-accent:#628eaa;--source-ink:#365e76}
-.portfolio-home #seo-resources .resource-link:nth-child(3){--source-wash:#edf3e9;--source-fill:#dcead6;--source-edge:#cadbc8;--source-accent:#71936e;--source-ink:#42643d}
-.portfolio-home #seo-resources .resource-link:nth-child(4){--source-wash:#f1edf8;--source-fill:#e5dcf1;--source-edge:#d8cee8;--source-accent:#8e79b4;--source-ink:#644b86}
-.portfolio-home #seo-resources .resource-link:nth-child(5){--source-wash:#fbf4df;--source-fill:#f4e8bc;--source-edge:#e0d3a2;--source-accent:#ad903c;--source-ink:#735a19}
-.portfolio-home #seo-resources .resource-link:nth-child(6){--source-wash:#fbefec;--source-fill:#f3d9d3;--source-edge:#e8ccc5;--source-accent:#b97b77;--source-ink:#804643}
-.portfolio-home #seo-resources .resource-link:nth-child(7){--source-wash:#e9f4ef;--source-fill:#d4eae1;--source-edge:#c4dfd3;--source-accent:#579484;--source-ink:#2f6559}
-.portfolio-home #seo-resources .resource-link:nth-child(8){--source-wash:#f8eee7;--source-fill:#eddacf;--source-edge:#dfcbbd;--source-accent:#ad8468;--source-ink:#79523b}
-.portfolio-home #seo-resources .resources-grid{
-  position:relative;isolation:isolate;column-gap:18px;row-gap:8px;
-}
+.portfolio-home #seo-resources .source-summary-label{gap:10px;line-height:1.35;min-width:0}
+.portfolio-home #seo-resources .source-count{width:29px;height:29px;flex:0 0 29px;border-radius:7px;background:#e3edff;color:#1e4ea6;font-size:.92rem}
+.portfolio-home #seo-resources .source-summary-action{width:24px;height:24px;flex:0 0 24px;border:0;border-radius:5px;background:#edf2f8;color:#25344c;font-size:1.24rem}
+.portfolio-home #seo-resources .resource-disclosure[open]{grid-column:1/-1}
+.portfolio-home #seo-resources .resource-disclosure[open] summary{border-bottom:1px solid #e5e9ef;background:#f7f9fc}
+.portfolio-home #seo-resources .resource-disclosure>div{padding:14px}
+.portfolio-home #seo-resources .resources-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;position:relative;isolation:isolate}
+.portfolio-home #seo-resources .resource-link:nth-child(1){--source-accent:#245ac5;--source-wash:#eef4ff;--source-edge:#cbdcff;--source-ink:#184997}
+.portfolio-home #seo-resources .resource-link:nth-child(2){--source-accent:#7042bf;--source-wash:#f5efff;--source-edge:#dfd0fa;--source-ink:#5a2d9f}
+.portfolio-home #seo-resources .resource-link:nth-child(3){--source-accent:#13805a;--source-wash:#e9f7ef;--source-edge:#bfebd2;--source-ink:#146347}
+.portfolio-home #seo-resources .resource-link:nth-child(4){--source-accent:#bf6518;--source-wash:#fff3e5;--source-edge:#f4d5b4;--source-ink:#995016}
+.portfolio-home #seo-resources .resource-link:nth-child(5){--source-accent:#bd416b;--source-wash:#fff0f5;--source-edge:#f4cada;--source-ink:#a22d56}
+.portfolio-home #seo-resources .resource-link:nth-child(6){--source-accent:#087d91;--source-wash:#eaf8fa;--source-edge:#b9e5eb;--source-ink:#086779}
+.portfolio-home #seo-resources .resource-link:nth-child(7){--source-accent:#a1770c;--source-wash:#fff7df;--source-edge:#eedda3;--source-ink:#785800}
+.portfolio-home #seo-resources .resource-link:nth-child(8){--source-accent:#4156a8;--source-wash:#eef0ff;--source-edge:#ccd3f6;--source-ink:#35478f}
 .portfolio-home #seo-resources .resource-link{
-  position:relative;overflow:visible;
-  background:linear-gradient(105deg,var(--source-wash,#fff7ed),#fffdfa 90%);
-  border:1px solid var(--source-edge,#e4d2bf);border-left:2px solid var(--source-accent,#b66b35);
-  color:#203a37;
-  transition:border-color .2s,box-shadow .2s,background-color .2s;
+  position:relative;overflow:hidden;display:grid;grid-template-columns:42px minmax(0,1fr) 18px;align-items:center;
+  min-width:0;min-height:86px;gap:11px;padding:12px 13px;border:1px solid var(--source-edge);border-radius:9px;
+  background:var(--source-wash);color:#222c3b;box-shadow:none;
+  transition:border-color .25s ease,background-color .25s ease,box-shadow .25s ease
 }
+.portfolio-home #seo-resources .resource-link[hidden]{display:none!important}
 .portfolio-home #seo-resources .resource-link .resource-icon,
 .portfolio-home #seo-resources .resource-link:nth-child(3n+2) .resource-icon,
 .portfolio-home #seo-resources .resource-link:nth-child(3n) .resource-icon{
-  background:var(--source-fill,#f6d8bd);color:var(--source-ink,#82441f);
-  border-color:var(--source-edge,#e7c8ae);
+  width:42px;height:42px;display:grid;place-items:center;border:0;border-radius:8px;
+  background:var(--source-accent);color:white;font-size:.7rem;font-weight:800;letter-spacing:-.02em
 }
-.portfolio-home #seo-resources .resource-link .resource-detail{color:#505b55}
-.portfolio-home #seo-resources .resource-link .resource-domain{color:var(--source-ink,#82441f)}
-.portfolio-home #seo-resources .resource-link .resource-arrow{color:var(--source-ink,#82441f)}
-/* A thin central spine and short branches connect the cards visually without changing their order. */
-.portfolio-home #seo-resources .resources-grid::before{
-  content:"";position:absolute;left:50%;top:18px;bottom:18px;width:1px;
-  background:#d3c8bc;pointer-events:none;z-index:-1;transform:translateX(-50%);
+.portfolio-home #seo-resources .resource-link .resource-title{font-size:.95rem;line-height:1.35;color:#243044}
+.portfolio-home #seo-resources .resource-link .resource-detail{font-size:.8rem;color:#505a67;line-height:1.45;margin:3px 0}
+.portfolio-home #seo-resources .resource-link .resource-domain{font-size:.72rem;color:var(--source-ink);line-height:1.4}
+.portfolio-home #seo-resources .resource-link .resource-arrow{color:var(--source-ink);justify-self:end;align-self:center;transition:transform .25s ease}
+.portfolio-home #seo-resources .resource-link::after{
+  content:"";position:absolute;left:0;bottom:0;width:100%;height:3px;background:var(--source-accent);
+  transform-origin:left;transform:scaleX(0);pointer-events:none
 }
-.portfolio-home #seo-resources .resource-link::before{
-  content:"";position:absolute;top:50%;width:9px;height:1px;
-  background:var(--source-edge,#e4d2bf);pointer-events:none;
-}
-.portfolio-home #seo-resources .resource-link:nth-child(odd)::before{right:-10px;left:auto}
-.portfolio-home #seo-resources .resource-link:nth-child(even)::before{left:-10px;right:auto}
-/* The moving signal travels on the spine; each adjacent card gets a short, matching color sweep. */
-.portfolio-home #seo-resources .resources-grid[data-flow-running="true"]::after{
-  content:"";position:absolute;left:50%;top:var(--flow-y,18px);width:7px;height:7px;border-radius:50%;
-  background:var(--flow-color,#b66b35);border:1px solid #fffdfa;
-  box-shadow:0 0 0 2px #fffdfa,0 0 7px var(--flow-color,#b66b35);
-  pointer-events:none;z-index:2;transform:translate(-50%,-50%);
-  transition:top .3s ease-in-out,background-color .2s;
-}
-.portfolio-home #seo-resources .resource-link[data-flow-active="true"]{
-  border-color:var(--source-accent);box-shadow:0 0 0 1px var(--source-edge),0 3px 9px #46372a12;
-}
-.portfolio-home #seo-resources .resource-link[data-flow-active="true"]::before{
-  height:2px;background:var(--source-accent);
-}
-.portfolio-home #seo-resources .resource-link[data-flow-active="true"]::after{
-  content:"";position:absolute;top:0;left:4px;right:4px;height:2px;
-  background:linear-gradient(90deg,var(--source-accent),var(--source-fill));
-  border-radius:4px;transform-origin:left;pointer-events:none;animation:sourceCardPass .46s ease-out both;
-}
-@keyframes sourceCardPass{0%{transform:scaleX(0);opacity:.7}100%{transform:scaleX(1);opacity:1}}
-.portfolio-home #seo-resources .link-approach>div:nth-child(1){border-left-color:#d99760}
-.portfolio-home #seo-resources .link-approach>div:nth-child(2){border-left-color:#83a382}
-.portfolio-home #seo-resources .link-approach>div:nth-child(3){border-left-color:#7299b0}
+.portfolio-home #seo-resources .resource-link[data-flow-active="true"]{border-color:var(--source-accent);background:var(--source-wash);box-shadow:0 2px 10px #21304414}
+.portfolio-home #seo-resources .resource-link[data-flow-active="true"]::after{animation:sourcePass .62s linear both}
+@keyframes sourcePass{0%{transform:scaleX(0)}100%{transform:scaleX(1)}}
+.portfolio-home #seo-resources .resource-link:focus-visible{outline:2px solid var(--source-accent);outline-offset:2px}
+.portfolio-home #seo-resources .link-approach{border-top-color:#e4e9ef;padding:15px 0 5px;margin-top:14px}
+.portfolio-home #seo-resources .link-approach>div:nth-child(1){border-left-color:#245ac5}
+.portfolio-home #seo-resources .link-approach>div:nth-child(2){border-left-color:#13805a}
+.portfolio-home #seo-resources .link-approach>div:nth-child(3){border-left-color:#7042bf}
+.portfolio-home #seo-resources .link-approach strong{color:#243044;font-size:.87rem}
+.portfolio-home #seo-resources .link-approach p{font-size:.79rem;color:#56616d}
+.portfolio-home #seo-resources .resource-foot{font-size:.76rem;margin-top:9px}
 @media(hover:hover) and (pointer:fine){
-  .portfolio-home #seo-resources .resource-link:hover{border-color:var(--source-accent);box-shadow:0 3px 9px #46372a0c}
+  .portfolio-home #seo-resources .resource-disclosure summary:hover{background:#edf3ff}
+  .portfolio-home #seo-resources .resource-link:hover{border-color:var(--source-accent);box-shadow:none;transform:none}
+  .portfolio-home #seo-resources .resource-link:hover .resource-arrow{transform:translate(2px,-2px)}
 }
 @media(max-width:680px){
-  .portfolio-home #seo-resources .resources-grid{padding-left:9px;row-gap:6px;column-gap:0}
-  .portfolio-home #seo-resources .resources-grid::before,
-  .portfolio-home #seo-resources .resources-grid[data-flow-running="true"]::after{left:2px}
-  .portfolio-home #seo-resources .resource-link:nth-child(n)::before{left:-8px;right:auto;width:7px}
+  .portfolio-home #seo-resources.section{padding-block:16px}
+  .portfolio-home #seo-resources .source-editorial{grid-template-columns:minmax(0,1fr);gap:11px;padding:13px 0}
+  .portfolio-home #seo-resources .section-title h2{font-size:clamp(1.28rem,5.5vw,1.58rem)}
+  .portfolio-home #seo-resources .section-title p{font-size:.79rem;line-height:1.5;margin-top:5px}
+  .portfolio-home #seo-resources .resource-disclosure summary{min-height:46px;padding:8px 10px;font-size:.83rem}
+  .portfolio-home #seo-resources .resource-disclosure>div{padding:8px}
+  .portfolio-home #seo-resources .resources-grid{grid-template-columns:minmax(0,1fr);gap:7px}
+  .portfolio-home #seo-resources .resource-link{grid-template-columns:34px minmax(0,1fr) 14px;gap:9px;min-height:57px;padding:9px}
+  .portfolio-home #seo-resources .resource-link .resource-icon,
+  .portfolio-home #seo-resources .resource-link:nth-child(3n+2) .resource-icon,
+  .portfolio-home #seo-resources .resource-link:nth-child(3n) .resource-icon{width:34px;height:34px;border-radius:7px;font-size:.59rem}
+  .portfolio-home #seo-resources .resource-link .resource-title{font-size:.82rem}
+  .portfolio-home #seo-resources .resource-link .resource-detail{font-size:.76rem}
+  .portfolio-home #seo-resources .resource-link .resource-domain{font-size:.68rem}
+  .portfolio-home #seo-resources .source-read-more:not([hidden]){background:#edf3ff;color:#184997;border-color:#cbdcff;min-height:44px;margin-top:9px;padding:8px 10px;font-size:.79rem}
 }
 @media(prefers-reduced-motion:reduce){
-  .portfolio-home #seo-resources .resources-grid[data-flow-running="true"]::after,
-  .portfolio-home #seo-resources .resource-link[data-flow-active="true"]::after{display:none}
-  .portfolio-home #seo-resources .resource-link{transition:none}
+  .portfolio-home #seo-resources .resource-link,
+  .portfolio-home #seo-resources .resource-link .resource-arrow,
+  .portfolio-home #seo-resources .resource-disclosure summary{transition:none}
+  .portfolio-home #seo-resources .resource-link::after{animation:none!important;transform:none;display:none}
+}
+/* Different accent colors for search expertise and service cards; preserve existing content and images. */
+.portfolio-home #search.brand-expertise{background:none}
+.portfolio-home #search .expert-seo{--expert-accent:#245ac5;--expert-pale:#eef4ff;--expert-rim:#d2def4;--expert-shade:#a7c4ee}
+.portfolio-home #search .expert-aeo{--expert-accent:#7042bf;--expert-pale:#f5efff;--expert-rim:#dfd0fa;--expert-shade:#ceb6f1}
+.portfolio-home #search .expert-geo{--expert-accent:#13805a;--expert-pale:#e9f7ef;--expert-rim:#bfebd2;--expert-shade:#a3dabb}
+.portfolio-home #search .expert-card{background:#fff;border-color:var(--expert-rim);box-shadow:none;border-radius:12px;transition:border-color .2s,transform .2s}
+.portfolio-home #search .expert-grid::before,.portfolio-home #search .expert-card:not(:last-child)::after{display:none}
+.portfolio-home #search .expert-demo{background:var(--expert-pale);box-shadow:none;border-color:var(--expert-rim);border-radius:9px}
+.portfolio-home #search .expert-demo::before{display:none}
+.portfolio-home #search .demo-query,.portfolio-home #search .demo-question,.portfolio-home #search .demo-result,.portfolio-home #search .demo-answer{box-shadow:none;border-color:var(--expert-rim);color:#273245}
+.portfolio-home #search .demo-sources span{background:#fff;color:var(--expert-accent)}
+.portfolio-home #search .expert-card[data-expert-active="true"] .demo-line{animation:expertLine .6s ease-out both;transform-origin:left}
+@keyframes expertLine{from{transform:scaleX(.15)}to{transform:scaleX(1)}}
+.portfolio-home #skills .skill-card:nth-child(1){--skill-accent:#245ac5;--skill-wash:#eef4ff}
+.portfolio-home #skills .skill-card:nth-child(2){--skill-accent:#13805a;--skill-wash:#e9f7ef}
+.portfolio-home #skills .skill-card:nth-child(3){--skill-accent:#bd416b;--skill-wash:#fff0f5}
+.portfolio-home #skills .skill-card:nth-child(4){--skill-accent:#bf6518;--skill-wash:#fff3e5}
+.portfolio-home #skills .skill-card:nth-child(5){--skill-accent:#7042bf;--skill-wash:#f5efff}
+.portfolio-home #skills .skill-card:nth-child(6){--skill-accent:#087d91;--skill-wash:#eaf8fa}
+.portfolio-home #skills .skill-card{background:var(--skill-wash);border:1px solid #dde1e6;border-radius:10px;box-shadow:none}
+.portfolio-home #skills .skill-copy h3{color:#263044}
+.portfolio-home #skills .skill-copy{border-top:3px solid var(--skill-accent)}
+.portfolio-home #skills .skill-read-more{color:var(--skill-accent)}
+@media(hover:hover) and (pointer:fine){
+  .portfolio-home #skills .skill-card:hover{border-color:var(--skill-accent);box-shadow:none}
+  .portfolio-home #search .expert-card:hover{border-color:var(--expert-accent);box-shadow:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .portfolio-home #search .expert-card[data-expert-active="true"] .demo-line{animation:none}
+  .portfolio-home #search .expert-card{transition:none}
 }
 </style>
 </head><body class="portfolio-home">
@@ -755,77 +688,51 @@
 })();
 </script>
 <script id="source-accent-motion">
-/* One finite, decorative sequence. No automatic looping or changes to link behavior. */
+/* Animate visible source cards in reading order, once per opening. No looping or layout shifts. */
 (() => {
-  const panel = document.querySelector('#seo-resources .source-editorial');
-  if (!panel) return;
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
-  if (!reduce.matches && 'IntersectionObserver' in window) {
-    panel.dataset.sourceMotion = 'ready';
-    const observer = new IntersectionObserver((entries) => {
-      if (entries.some(entry => entry.isIntersecting)) {
-        panel.dataset.sourceMotion = 'play';
-        observer.disconnect();
-      }
-    }, {threshold: 0.12});
-    observer.observe(panel);
-  }
-  const disclosure = panel.querySelector('.resource-disclosure');
-  const grid = panel.querySelector('.resources-grid');
-  if (!disclosure || !grid) return;
-  const cards = Array.from(grid.querySelectorAll('.resource-link'));
-  const more = panel.querySelector('.source-read-more');
-  let active = null, timer = null;
-  const visible = () => cards.filter(card => !card.hidden && card.getClientRects().length > 0);
-  const stop = () => {
-    if (timer !== null) window.clearTimeout(timer);
-    timer = null;
-    if (active) active.removeAttribute('data-flow-active');
-    active = null;
-    grid.removeAttribute('data-flow-running');
-  };
-  const place = () => {
-    if (!active) return;
-    const r = active.getBoundingClientRect(), g = grid.getBoundingClientRect();
-    grid.style.setProperty('--flow-y', (r.top - g.top + r.height / 2) + 'px');
-    grid.style.setProperty('--flow-color', getComputedStyle(active).getPropertyValue('--source-accent').trim());
-  };
-  const start = list => {
+  const panel=document.querySelector('#seo-resources .source-editorial');
+  const disclosure=panel?.querySelector('.resource-disclosure');
+  if(!disclosure)return;
+  const cards=[...disclosure.querySelectorAll('.resource-link')];
+  const more=disclosure.querySelector('.source-read-more');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+  const visible=()=>cards.filter(card=>!card.hidden&&card.getClientRects().length);
+  let timer=null,active=null;
+  const stop=()=>{clearTimeout(timer);timer=null;active?.removeAttribute('data-flow-active');active=null};
+  const play=items=>{
     stop();
-    if (reduce.matches || !disclosure.open || document.hidden || list.length === 0) return;
-    let index = 0;
-    const step = () => {
-      if (!disclosure.open || reduce.matches || document.hidden) {stop();return;}
-      if (active) active.removeAttribute('data-flow-active');
-      active = null;
-      if (index >= list.length) {stop();return;}
-      active = list[index++];
-      if (active.hidden || !active.getClientRects().length) {step();return;}
-      active.setAttribute('data-flow-active','true');
-      place();
-      grid.setAttribute('data-flow-running','true');
-      timer = window.setTimeout(step, 510);
+    if(reduce.matches||document.hidden||!disclosure.open)return;
+    let i=0;
+    const next=()=>{
+      active?.removeAttribute('data-flow-active');active=null;
+      if(reduce.matches||document.hidden||!disclosure.open||i>=items.length){stop();return}
+      const card=items[i++];
+      if(card.hidden||!card.getClientRects().length){next();return}
+      active=card;card.setAttribute('data-flow-active','true');
+      timer=setTimeout(next,650);
     };
-    step();
+    next();
   };
-  disclosure.addEventListener('toggle', () => {
-    if (!disclosure.open) {stop();return;}
-    window.requestAnimationFrame(() => start(visible()));
-  });
-  if (more) more.addEventListener('click', () => {
-    const before = visible();
-    window.requestAnimationFrame(() => {
-      const after = visible();
-      const added = after.filter(card => !before.includes(card));
-      if (added.length) start(added);
-      else stop();
-    });
-  }, true);
-  window.addEventListener('resize', place, {passive:true});
-  document.addEventListener('visibilitychange', () => {if (document.hidden) stop();});
-  const motionChange = () => {if (reduce.matches) stop();};
-  if (reduce.addEventListener) reduce.addEventListener('change', motionChange);
-  else if (reduce.addListener) reduce.addListener(motionChange);
+  disclosure.addEventListener('toggle',()=>{if(disclosure.open)requestAnimationFrame(()=>play(visible()));else stop()});
+  more?.addEventListener('click',()=>{const before=new Set(visible());requestAnimationFrame(()=>play(visible().filter(card=>!before.has(card))))},true);
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+  const change=()=>{if(reduce.matches)stop()};
+  if(reduce.addEventListener)reduce.addEventListener('change',change);else if(reduce.addListener)reduce.addListener(change);
+  const expert=document.querySelector('#search .expert-grid');
+  if(expert&&!reduce.matches&&'IntersectionObserver'in window){
+    const observer=new IntersectionObserver(entries=>{
+      if(!entries.some(e=>e.isIntersecting))return;
+      observer.disconnect();
+      const items=[...expert.querySelectorAll('.expert-card')];
+      items.forEach((card,i)=>setTimeout(()=>{
+        if(!reduce.matches&&!document.hidden){
+          card.setAttribute('data-expert-active','true');
+          setTimeout(()=>card.removeAttribute('data-expert-active'),650);
+        }
+      },i*650));
+    },{threshold:.15});
+    observer.observe(expert);
+  }
 })();
 </script>
 </body></html>
