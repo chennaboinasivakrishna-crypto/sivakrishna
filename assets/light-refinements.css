@@ -32,16 +32,6 @@
 .portfolio-home #insights .blog-card{border-color:#c9c5b9;border-radius:13px;overflow:hidden;box-shadow:0 3px 13px #302b230b}
 .portfolio-home #insights .blog-cover{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 .portfolio-home #insights .blog-meta{color:#315e54;font-weight:700;letter-spacing:.035em;font-size:.7rem}
-.portfolio-home #seo-resources .section-title{margin-bottom:24px}
-.portfolio-home .resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.portfolio-home .resource-card{
-  display:flex;flex-direction:column;gap:9px;min-width:0;padding:19px 20px 21px;border:1px solid #c9c5b9;
-  background:#fffdf9;border-radius:12px;transition:transform .2s,border-color .2s,box-shadow .2s;
-}
-.portfolio-home .resource-top{display:flex;justify-content:space-between;align-items:start;gap:6px;color:#426e61;font-size:.72rem;font-weight:700;line-height:1.4}
-.portfolio-home .resource-arrow{display:grid;place-items:center;width:30px;height:30px;flex:0 0 30px;font-size:1rem;border-radius:50%;background:#e7ede4;color:#176b60}
-.portfolio-home .resource-card h3{font-size:1.04rem;line-height:1.35;letter-spacing:-.025em}
-.portfolio-home .resource-card p{font-size:.86rem;line-height:1.55}
 .portfolio-home #contact .project-brief{grid-column:1/-1;border-top:1px solid #bdcec3;padding-top:12px;min-width:0}
 .portfolio-home #contact .project-brief summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;list-style:none;color:var(--teal);font-weight:750;cursor:pointer}
 .portfolio-home #contact .project-brief summary::-webkit-details-marker{display:none}
@@ -60,10 +50,8 @@
 .portfolio-home #contact .brief-feedback:empty{display:none}
 .portfolio-home #contact .brief-feedback{font-size:.83rem}
 @media(hover:hover) and (pointer:fine){
- .portfolio-home .resource-card:hover{transform:translateY(-3px);border-color:#9dac9d;box-shadow:0 8px 22px #192b3010}
  .portfolio-home #work .work-swipe-arrow:not(:disabled):hover,.portfolio-home #work .reel-arrow:not(:disabled):hover{background:#e8eee7}
 }
-@media(max-width:950px){.portfolio-home .resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){
  .portfolio-home #home.profile-hero .profile-portrait{box-shadow:0 6px 17px #263e3023;border-radius:12px}
  .portfolio-home #home.profile-hero .actions .btn{min-height:48px}
@@ -73,17 +61,51 @@
  .portfolio-home #search .expert-card{border-radius:12px}
  .portfolio-home #skills .skill-grid{gap:11px}
  .portfolio-home #skills .skill-card{border-radius:11px}
- .portfolio-home #seo-resources .resource-grid{gap:10px}
- .portfolio-home .resource-card{padding:13px 12px 14px;gap:7px}
- .portfolio-home .resource-top{font-size:.66rem}
- .portfolio-home .resource-arrow{width:25px;height:25px;flex-basis:25px;font-size:.9rem}
- .portfolio-home .resource-card h3{font-size:.9rem}
- .portfolio-home .resource-card p{font-size:.78rem;line-height:1.48}
  .portfolio-home #contact .contact-panel{gap:17px}
  .portfolio-home #contact .brief-fields{grid-template-columns:1fr}
  .portfolio-home #contact .brief-actions .btn{flex:1}
 }
-@media(max-width:359px){.portfolio-home #seo-resources .resource-grid{grid-template-columns:1fr}.portfolio-home .resource-card p{font-size:.86rem}}
 @media(prefers-reduced-motion:reduce){.portfolio-home *,.portfolio-home *::before,.portfolio-home *::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
 .portfolio-home #work .reel-swipe-hint[hidden]{display:none!important}
+
+/* Restored connected-search source disclosure, adapted to the approved light palette. */
+.portfolio-home #seo-resources .section-title{margin-bottom:22px}
+.portfolio-home #seo-resources .resource-disclosure{border:1px solid #c6cbbf;border-radius:13px;background:#f1f3ec;overflow:hidden}
+.portfolio-home #seo-resources .resource-disclosure summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:13px 21px;color:#173b38;font-weight:750;cursor:pointer}
+.portfolio-home #seo-resources .resource-disclosure summary::-webkit-details-marker{display:none}
+.portfolio-home #seo-resources .resource-disclosure summary:focus-visible{outline:2px solid #b96931;outline-offset:-3px}
+.portfolio-home #seo-resources .source-summary-action{display:grid;place-items:center;width:32px;height:32px;flex:0 0 32px;border:1px solid #adbdaf;border-radius:50%;font-size:1.3rem;line-height:1;color:#176b60;background:#fffdf8;transition:transform .2s}
+.portfolio-home #seo-resources .resource-disclosure[open] summary{border-bottom:1px solid #cbd0c3}
+.portfolio-home #seo-resources .resource-disclosure[open] .source-summary-action{transform:rotate(45deg)}
+.portfolio-home #seo-resources .resource-disclosure>div{padding:16px}
+.portfolio-home #seo-resources .resources-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.portfolio-home #seo-resources .resource-link{display:grid;grid-template-columns:46px minmax(0,1fr) 22px;align-items:center;gap:13px;padding:14px;min-width:0;border:1px solid #d4d3c9;background:#fffdf9;border-radius:10px;transition:border-color .2s,box-shadow .2s,transform .2s}
+.portfolio-home #seo-resources .resource-icon{width:46px;height:46px;display:grid;place-items:center;border:1px solid #d3ded1;background:#e7eee4;border-radius:9px;color:#176b60;font-size:.7rem;font-weight:800;letter-spacing:-.02em}
+.portfolio-home #seo-resources .resource-link:nth-child(3n+2) .resource-icon{background:#e7edf0;color:#426778;border-color:#d5e0e4}
+.portfolio-home #seo-resources .resource-link:nth-child(3n) .resource-icon{background:#f3ebdf;color:#91623e;border-color:#e5d8c4}
+.portfolio-home #seo-resources .resource-title{display:block;font:750 .98rem/1.35 var(--display);color:var(--text)}
+.portfolio-home #seo-resources .resource-detail{display:block;margin:4px 0;font-size:.82rem;line-height:1.45;color:var(--muted)}
+.portfolio-home #seo-resources .resource-domain{display:block;color:#356758;font-size:.72rem;font-weight:650;line-height:1.4;overflow-wrap:anywhere}
+.portfolio-home #seo-resources .resource-arrow{color:#176b60;font-size:1.1rem;align-self:start;justify-self:end}
+.portfolio-home #seo-resources .link-approach{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:19px 0 13px;margin-top:13px;border-top:1px solid #d0d6c9}
+.portfolio-home #seo-resources .link-approach>div{padding-left:12px;border-left:2px solid #91b1a2;min-width:0}
+.portfolio-home #seo-resources .link-approach strong{display:block;color:#173b38;font-size:.88rem;line-height:1.4}
+.portfolio-home #seo-resources .link-approach p{font-size:.8rem;line-height:1.5;margin-top:4px}
+.portfolio-home #seo-resources .resource-foot{font-size:.78rem;margin-top:10px}
+.portfolio-home #seo-resources .resource-foot a{display:inline-block;text-decoration:underline;text-underline-offset:2px}
+@media(hover:hover) and (pointer:fine){.portfolio-home #seo-resources .resource-link:hover{transform:translateY(-2px);border-color:#a0b5a2;box-shadow:0 5px 15px #192b3010}.portfolio-home #seo-resources .resource-disclosure summary:hover{background:#e9ede4}}
+@media(max-width:680px){
+ .portfolio-home #seo-resources .section-title{margin-bottom:15px}
+ .portfolio-home #seo-resources .resource-disclosure summary{padding:12px 14px;font-size:.91rem}
+ .portfolio-home #seo-resources .resource-disclosure>div{padding:10px}
+ .portfolio-home #seo-resources .resources-grid{grid-template-columns:1fr;gap:8px}
+ .portfolio-home #seo-resources .resource-link{grid-template-columns:38px minmax(0,1fr) 16px;gap:9px;padding:11px 10px}
+ .portfolio-home #seo-resources .resource-icon{width:38px;height:38px;font-size:.65rem}
+ .portfolio-home #seo-resources .resource-title{font-size:.89rem}
+ .portfolio-home #seo-resources .resource-detail{font-size:.79rem}
+ .portfolio-home #seo-resources .resource-domain{font-size:.71rem}
+ .portfolio-home #seo-resources .link-approach{grid-template-columns:1fr;gap:11px;padding-top:14px}
+ .portfolio-home #seo-resources .resource-foot{line-height:1.6}
+}
+@media(prefers-reduced-motion:reduce){.portfolio-home #seo-resources .resource-link,.portfolio-home #seo-resources .source-summary-action{transition:none}}
