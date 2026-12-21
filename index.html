@@ -226,15 +226,24 @@
 .portfolio-home #search .demo-sources span{background:#fff;color:var(--expert-accent)}
 .portfolio-home #search .expert-card[data-expert-active="true"] .demo-line{animation:expertLine .6s ease-out both;transform-origin:left}
 @keyframes expertLine{from{transform:scaleX(.15)}to{transform:scaleX(1)}}
-.portfolio-home #skills .skill-card:nth-child(1){--skill-accent:#245ac5;--skill-wash:#eef4ff}
-.portfolio-home #skills .skill-card:nth-child(2){--skill-accent:#13805a;--skill-wash:#e9f7ef}
-.portfolio-home #skills .skill-card:nth-child(3){--skill-accent:#bd416b;--skill-wash:#fff0f5}
-.portfolio-home #skills .skill-card:nth-child(4){--skill-accent:#bf6518;--skill-wash:#fff3e5}
-.portfolio-home #skills .skill-card:nth-child(5){--skill-accent:#7042bf;--skill-wash:#f5efff}
-.portfolio-home #skills .skill-card:nth-child(6){--skill-accent:#087d91;--skill-wash:#eaf8fa}
-.portfolio-home #skills .skill-card{background:var(--skill-wash);border:1px solid #dde1e6;border-radius:10px;box-shadow:none}
+/* A soft background separates About Me without adding a new card or changing its layout. */
+.portfolio-home #about.section{
+  background-color:#edf4ef;
+  background-image:radial-gradient(ellipse at 100% 0%,#e0edf6 0%,transparent 65%);
+  border-top-color:#d5e3df
+}
+.portfolio-home #about .ticks{border-top-color:#cadbd5}
+/* Keep the existing service palette, but use a single fine outline and photo separator. */
+.portfolio-home #skills .skill-card:nth-child(1){--skill-accent:#245ac5;--skill-wash:#eef4ff;--skill-edge:#a8bde3}
+.portfolio-home #skills .skill-card:nth-child(2){--skill-accent:#13805a;--skill-wash:#e9f7ef;--skill-edge:#9bc9b5}
+.portfolio-home #skills .skill-card:nth-child(3){--skill-accent:#bd416b;--skill-wash:#fff0f5;--skill-edge:#dcb0c0}
+.portfolio-home #skills .skill-card:nth-child(4){--skill-accent:#bf6518;--skill-wash:#fff3e5;--skill-edge:#ddbf9d}
+.portfolio-home #skills .skill-card:nth-child(5){--skill-accent:#7042bf;--skill-wash:#f5efff;--skill-edge:#c4afe4}
+.portfolio-home #skills .skill-card:nth-child(6){--skill-accent:#087d91;--skill-wash:#eaf8fa;--skill-edge:#9ccbd2}
+.portfolio-home #skills .skill-card{background:var(--skill-wash);border:1px solid var(--skill-edge);border-radius:10px;box-shadow:none}
 .portfolio-home #skills .skill-copy h3{color:#263044}
-.portfolio-home #skills .skill-copy{border-top:3px solid var(--skill-accent)}
+.portfolio-home #skills .skill-visual{border-bottom:1px solid var(--skill-accent)}
+.portfolio-home #skills .skill-copy{border-top:0}
 .portfolio-home #skills .skill-read-more{color:var(--skill-accent)}
 @media(hover:hover) and (pointer:fine){
   .portfolio-home #skills .skill-card:hover{border-color:var(--skill-accent);box-shadow:none}
