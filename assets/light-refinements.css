@@ -109,3 +109,62 @@
  .portfolio-home #seo-resources .resource-foot{line-height:1.6}
 }
 @media(prefers-reduced-motion:reduce){.portfolio-home #seo-resources .resource-link,.portfolio-home #seo-resources .source-summary-action{transition:none}}
+
+/* Warm editorial panel: source section only; keep typography and existing disclosure behavior. */
+.portfolio-home #seo-resources .source-editorial{
+  border:1px solid #d8c7ae;border-radius:18px;overflow:hidden;
+  background:radial-gradient(ellipse at 94% 0%,#e6d1af88 0%,transparent 54%),linear-gradient(118deg,#fbf4e8 0%,#f1e4d0 100%);
+  padding:clamp(20px,3.3vw,37px);
+  box-shadow:0 5px 18px #5d4a3210;
+}
+.portfolio-home #seo-resources .source-editorial .section-title{
+  margin-bottom:23px;position:relative;padding-left:18px;
+  border-left:3px solid #ac7850;
+}
+.portfolio-home #seo-resources .section-title h2{font-size:clamp(1.95rem,4vw,3rem);line-height:1.12;color:#203a37}
+.portfolio-home #seo-resources .section-title h2 span{color:#805332}
+.portfolio-home #seo-resources .section-title p{margin-top:11px;color:#5c554b;max-width:700px}
+.portfolio-home #seo-resources .resource-disclosure{border:1px solid #1d443d;border-radius:12px;background:#fffcf6;box-shadow:0 5px 12px #203a3712}
+.portfolio-home #seo-resources .resource-disclosure summary{
+  padding:15px 20px;min-height:76px;gap:16px;color:#fffaf2;
+  background:linear-gradient(110deg,#173b38 0%,#28554a 100%);transition:background .2s;
+}
+.portfolio-home #seo-resources .source-summary-label{display:flex;align-items:center;min-width:0;gap:14px;line-height:1.35}
+.portfolio-home #seo-resources .source-count{
+  display:grid;place-items:center;width:42px;height:42px;flex:0 0 42px;border-radius:10px;
+  color:#26443c;background:#f1dfbe;
+  font:800 1.25rem/1 var(--display);
+}
+.portfolio-home #seo-resources .source-summary-action{width:38px;height:38px;flex:0 0 38px;background:#f2e2c7;border:1px solid #f2e2c7;color:#173b38;font-size:1.4rem}
+.portfolio-home #seo-resources .resource-disclosure[open] summary{border-bottom-color:#32564c}
+.portfolio-home #seo-resources .resource-disclosure>div{padding:17px}
+.portfolio-home #seo-resources .resource-link{border-color:#ded4c4;background:#fffdf9;border-radius:10px}
+.portfolio-home #seo-resources .resource-icon{background:#f2e4d1;color:#805332;border-color:#e8d7bb}
+.portfolio-home #seo-resources .resource-link:nth-child(3n+2) .resource-icon{background:#e2ece3;color:#315c4a;border-color:#d2e1d5}
+.portfolio-home #seo-resources .resource-link:nth-child(3n) .resource-icon{background:#e8eaf0;color:#4d6377;border-color:#d8dde5}
+.portfolio-home #seo-resources .resource-domain{color:#805332}
+.portfolio-home #seo-resources .link-approach{border-top-color:#e5d9c6}
+.portfolio-home #seo-resources .link-approach>div{border-left-color:#b38a61}
+@media(hover:hover) and (pointer:fine){
+ .portfolio-home #seo-resources .resource-disclosure summary:hover{background:linear-gradient(110deg,#204c43,#326354)}
+ .portfolio-home #seo-resources .resource-link:hover{border-color:#ba9f7c;box-shadow:0 5px 14px #5d4a3210}
+}
+@media(max-width:680px){
+ .portfolio-home #seo-resources .source-editorial{padding:17px;border-radius:14px}
+ .portfolio-home #seo-resources .source-editorial .section-title{padding-left:12px;margin-bottom:18px}
+ .portfolio-home #seo-resources .section-title h2{font-size:clamp(1.65rem,7.3vw,2rem)}
+ .portfolio-home #seo-resources .section-title p{font-size:.86rem;line-height:1.55;margin-top:8px}
+ .portfolio-home #seo-resources .resource-disclosure summary{padding:11px 12px;min-height:64px;gap:9px;font-size:.85rem}
+ .portfolio-home #seo-resources .source-summary-label{gap:9px}
+ .portfolio-home #seo-resources .source-count{width:32px;height:35px;flex-basis:32px;border-radius:7px;font-size:1.05rem}
+ .portfolio-home #seo-resources .source-summary-action{width:32px;height:32px;flex-basis:32px;font-size:1.15rem}
+ .portfolio-home #seo-resources .resource-disclosure>div{padding:9px}
+ .portfolio-home #seo-resources .resource-link{grid-template-columns:32px minmax(0,1fr) 13px;gap:7px;padding:10px 8px}
+ .portfolio-home #seo-resources .resource-icon{width:32px;height:32px;font-size:.56rem}
+}
+@media(max-width:360px){
+ .portfolio-home #seo-resources .source-editorial{padding:12px}
+ .portfolio-home #seo-resources .resource-disclosure summary{padding:10px;gap:7px}
+ .portfolio-home #seo-resources .source-summary-label{gap:7px}
+}
+@media(prefers-reduced-motion:reduce){.portfolio-home #seo-resources .resource-disclosure summary{transition:none}}
