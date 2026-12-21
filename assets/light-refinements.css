@@ -214,3 +214,33 @@
  .portfolio-home #skills .skill-copy h3{font-size:.84rem}
  .portfolio-home #skills .skill-copy .skill-short{font-size:.75rem}
 }
+
+/* Contact: compact phone layout, with comfortable touch targets and readable addresses. */
+.portfolio-home #contact .contact-mobile-copy{display:none}
+@media(max-width:680px){
+ .portfolio-home #contact.contact-wrap{padding-top:12px;padding-bottom:32px}
+ .portfolio-home #contact .contact-panel{padding:18px 16px;gap:15px;border-radius:12px;grid-template-columns:minmax(0,1fr)}
+ .portfolio-home #contact .contact-copy .section-kicker{font-size:.65rem;line-height:1.4;letter-spacing:.09em;margin:0 0 10px}
+ .portfolio-home #contact .contact-copy h2{font-size:clamp(1.62rem,6.5vw,2rem);line-height:1.13;letter-spacing:-.035em;margin:0}
+ .portfolio-home #contact .contact-copy .contact-desktop-copy{display:none}
+ .portfolio-home #contact .contact-copy .contact-mobile-copy{display:block;font-size:.87rem;line-height:1.55;margin:12px 0 0;max-width:32ch}
+ .portfolio-home #contact .contact-copy .actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:15px 0 0}
+ .portfolio-home #contact .contact-copy .actions .btn{display:flex;align-items:center;justify-content:center;min-height:44px;padding:9px 10px;font-size:.83rem;line-height:1.3;text-align:center;margin:0;border-radius:7px}
+ .portfolio-home #contact .contact-links{min-width:0;border-top:1px solid #c9d7cb;padding-top:3px}
+ .portfolio-home #contact .contact-links a{grid-template-columns:minmax(0,1fr) 15px;gap:3px 9px;padding:9px 0;min-height:44px;align-items:center}
+ .portfolio-home #contact .contact-links small{font-size:.61rem;font-weight:650;line-height:1.35;letter-spacing:.055em}
+ .portfolio-home #contact .contact-links b{min-width:0;font-size:.83rem;line-height:1.42;font-weight:700;overflow-wrap:normal;word-break:normal}
+ .portfolio-home #contact .contact-links .contact-address{font-size:.78rem;letter-spacing:-.012em;overflow-wrap:anywhere}
+ .portfolio-home #contact .contact-links span{font-size:.85rem;justify-self:end}
+ .portfolio-home #contact .project-brief{padding-top:6px}
+ .portfolio-home #contact .project-brief summary{min-height:44px;font-size:.85rem;gap:8px;line-height:1.35}
+ .portfolio-home #contact .brief-toggle{width:28px;height:28px;font-size:1rem}
+ .portfolio-home #contact .project-brief>p{font-size:.79rem;line-height:1.5;margin:2px 0 12px}
+ .portfolio-home #contact .brief-form{gap:11px}
+ .portfolio-home #contact .brief-form label{font-size:.8rem}
+ .portfolio-home #contact .brief-actions .btn{font-size:.79rem;padding:9px 8px;min-height:44px;line-height:1.35}
+}
+@media(max-width:350px){
+ .portfolio-home #contact .contact-panel{padding:16px 13px;gap:12px}
+ .portfolio-home #contact .contact-copy .actions .btn{font-size:.79rem;padding-inline:6px}
+}
