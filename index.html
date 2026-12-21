@@ -117,14 +117,14 @@
 @media(prefers-reduced-motion:reduce){.portfolio-home #search .expert-card{transition:none;transform:none!important}}
 </style>
 <style id="compact-source-design">
-/* Compact peach sources panel, with a sequential bottom accent. Original controls and links remain. */
+/* Compact warm-neutral source panel with individual color accents and a connected path. */
 .portfolio-home #seo-resources.section{
   padding-block:25px;
 }
 .portfolio-home #seo-resources .source-editorial{
   display:grid;grid-template-columns:minmax(0,1fr) minmax(215px,max-content);
   position:relative;align-items:center;gap:15px 24px;padding:17px 20px;
-  background:linear-gradient(112deg,#fff8ef,#fbe8d5);border:1px solid #e3cbb5;border-radius:12px;
+  background:linear-gradient(112deg,#fffbf5,#f9ecdd);border:1px solid #e1cdb9;border-radius:12px;
   box-shadow:none;overflow:visible;
 }
 .portfolio-home #seo-resources .source-editorial .section-title{
@@ -140,7 +140,7 @@
 }
 .portfolio-home #seo-resources .resource-disclosure{
   min-width:0;border:1px solid #d6a981;border-radius:9px;
-  background:#fff8ee;box-shadow:none;overflow:hidden;
+  background:#fffcf8;box-shadow:none;overflow:hidden;
 }
 .portfolio-home #seo-resources .resource-disclosure summary{
   min-height:46px;padding:8px 12px;gap:10px;color:#67381e;
@@ -214,10 +214,10 @@
   pointer-events:none;border-radius:3px;
 }
 .portfolio-home #seo-resources .source-editorial::before{
-  background:linear-gradient(90deg,#efd6bf 0 32%,transparent 32% 34%,#efd6bf 34% 66%,transparent 66% 68%,#efd6bf 68% 100%);
+  background:linear-gradient(90deg,#efd6bf 0 32%,transparent 32% 34%,#dbe7d9 34% 66%,transparent 66% 68%,#dae6ee 68% 100%);
 }
 .portfolio-home #seo-resources .source-editorial::after{
-  background:linear-gradient(90deg,#e9ab72 0 32%,transparent 32% 34%,#df9655 34% 66%,transparent 66% 68%,#c9793f 68% 100%);
+  background:linear-gradient(90deg,#d99760 0 32%,transparent 32% 34%,#83a382 34% 66%,transparent 66% 68%,#7299b0 68% 100%);
 }
 .portfolio-home #seo-resources .source-editorial[data-source-motion="ready"]::after{clip-path:inset(0 100% 0 0)}
 .portfolio-home #seo-resources .source-editorial[data-source-motion="play"]::after{animation:sourceAccentSequence 1.6s ease-in-out both}
@@ -227,29 +227,89 @@
   63%,71%{clip-path:inset(0 34% 0 0)}
   100%{clip-path:inset(0 0 0 0)}
 }
-.portfolio-home #seo-resources .resource-link:nth-child(3n+2) .resource-icon{background:#fff0df;color:#894719;border-color:#eed8c3}
-.portfolio-home #seo-resources .resource-link:nth-child(3n) .resource-icon{background:#f9e9d8;color:#8e4d27;border-color:#ead4bc}
-.portfolio-home #seo-resources .resource-disclosure[open] .resource-link:not([hidden]){
-  animation:sourceLinkReveal .34s ease-out both;
-}
-.portfolio-home #seo-resources .resource-disclosure[open] .resource-link:nth-child(2){animation-delay:45ms}
-.portfolio-home #seo-resources .resource-disclosure[open] .resource-link:nth-child(3){animation-delay:90ms}
-.portfolio-home #seo-resources .resource-disclosure[open] .resource-link:nth-child(4){animation-delay:135ms}
-.portfolio-home #seo-resources .resource-disclosure[open] .resource-link:nth-child(5){animation-delay:180ms}
-.portfolio-home #seo-resources .resource-disclosure[open] .resource-link:nth-child(6){animation-delay:225ms}
-.portfolio-home #seo-resources .resource-disclosure[open] .resource-link:nth-child(7){animation-delay:270ms}
-.portfolio-home #seo-resources .resource-disclosure[open] .resource-link:nth-child(8){animation-delay:315ms}
-@keyframes sourceLinkReveal{
-  from{opacity:.7;transform:translateY(4px)}
-  to{opacity:1;transform:translateY(0)}
-}
 @media(max-width:680px){
   .portfolio-home #seo-resources .source-editorial::before,
   .portfolio-home #seo-resources .source-editorial::after{left:12px;right:12px}
 }
 @media(prefers-reduced-motion:reduce){
   .portfolio-home #seo-resources .source-editorial[data-source-motion]::after{animation:none;clip-path:none}
-  .portfolio-home #seo-resources .resource-disclosure[open] .resource-link:not([hidden]){animation:none;opacity:1;transform:none}
+}
+
+/* Eight individual card tones; neutral titles and readable descriptions. */
+.portfolio-home #seo-resources .resource-link:nth-child(1){--source-wash:#fff1e4;--source-fill:#f6d8bd;--source-edge:#e7c8ae;--source-accent:#b66b35;--source-ink:#82441f}
+.portfolio-home #seo-resources .resource-link:nth-child(2){--source-wash:#edf4f8;--source-fill:#d9e8f0;--source-edge:#c5d8e3;--source-accent:#628eaa;--source-ink:#365e76}
+.portfolio-home #seo-resources .resource-link:nth-child(3){--source-wash:#edf3e9;--source-fill:#dcead6;--source-edge:#cadbc8;--source-accent:#71936e;--source-ink:#42643d}
+.portfolio-home #seo-resources .resource-link:nth-child(4){--source-wash:#f1edf8;--source-fill:#e5dcf1;--source-edge:#d8cee8;--source-accent:#8e79b4;--source-ink:#644b86}
+.portfolio-home #seo-resources .resource-link:nth-child(5){--source-wash:#fbf4df;--source-fill:#f4e8bc;--source-edge:#e0d3a2;--source-accent:#ad903c;--source-ink:#735a19}
+.portfolio-home #seo-resources .resource-link:nth-child(6){--source-wash:#fbefec;--source-fill:#f3d9d3;--source-edge:#e8ccc5;--source-accent:#b97b77;--source-ink:#804643}
+.portfolio-home #seo-resources .resource-link:nth-child(7){--source-wash:#e9f4ef;--source-fill:#d4eae1;--source-edge:#c4dfd3;--source-accent:#579484;--source-ink:#2f6559}
+.portfolio-home #seo-resources .resource-link:nth-child(8){--source-wash:#f8eee7;--source-fill:#eddacf;--source-edge:#dfcbbd;--source-accent:#ad8468;--source-ink:#79523b}
+.portfolio-home #seo-resources .resources-grid{
+  position:relative;isolation:isolate;column-gap:18px;row-gap:8px;
+}
+.portfolio-home #seo-resources .resource-link{
+  position:relative;overflow:visible;
+  background:linear-gradient(105deg,var(--source-wash,#fff7ed),#fffdfa 90%);
+  border:1px solid var(--source-edge,#e4d2bf);border-left:2px solid var(--source-accent,#b66b35);
+  color:#203a37;
+  transition:border-color .2s,box-shadow .2s,background-color .2s;
+}
+.portfolio-home #seo-resources .resource-link .resource-icon,
+.portfolio-home #seo-resources .resource-link:nth-child(3n+2) .resource-icon,
+.portfolio-home #seo-resources .resource-link:nth-child(3n) .resource-icon{
+  background:var(--source-fill,#f6d8bd);color:var(--source-ink,#82441f);
+  border-color:var(--source-edge,#e7c8ae);
+}
+.portfolio-home #seo-resources .resource-link .resource-detail{color:#505b55}
+.portfolio-home #seo-resources .resource-link .resource-domain{color:var(--source-ink,#82441f)}
+.portfolio-home #seo-resources .resource-link .resource-arrow{color:var(--source-ink,#82441f)}
+/* A thin central spine and short branches connect the cards visually without changing their order. */
+.portfolio-home #seo-resources .resources-grid::before{
+  content:"";position:absolute;left:50%;top:18px;bottom:18px;width:1px;
+  background:#d3c8bc;pointer-events:none;z-index:-1;transform:translateX(-50%);
+}
+.portfolio-home #seo-resources .resource-link::before{
+  content:"";position:absolute;top:50%;width:9px;height:1px;
+  background:var(--source-edge,#e4d2bf);pointer-events:none;
+}
+.portfolio-home #seo-resources .resource-link:nth-child(odd)::before{right:-10px;left:auto}
+.portfolio-home #seo-resources .resource-link:nth-child(even)::before{left:-10px;right:auto}
+/* The moving signal travels on the spine; each adjacent card gets a short, matching color sweep. */
+.portfolio-home #seo-resources .resources-grid[data-flow-running="true"]::after{
+  content:"";position:absolute;left:50%;top:var(--flow-y,18px);width:7px;height:7px;border-radius:50%;
+  background:var(--flow-color,#b66b35);border:1px solid #fffdfa;
+  box-shadow:0 0 0 2px #fffdfa,0 0 7px var(--flow-color,#b66b35);
+  pointer-events:none;z-index:2;transform:translate(-50%,-50%);
+  transition:top .3s ease-in-out,background-color .2s;
+}
+.portfolio-home #seo-resources .resource-link[data-flow-active="true"]{
+  border-color:var(--source-accent);box-shadow:0 0 0 1px var(--source-edge),0 3px 9px #46372a12;
+}
+.portfolio-home #seo-resources .resource-link[data-flow-active="true"]::before{
+  height:2px;background:var(--source-accent);
+}
+.portfolio-home #seo-resources .resource-link[data-flow-active="true"]::after{
+  content:"";position:absolute;top:0;left:4px;right:4px;height:2px;
+  background:linear-gradient(90deg,var(--source-accent),var(--source-fill));
+  border-radius:4px;transform-origin:left;pointer-events:none;animation:sourceCardPass .46s ease-out both;
+}
+@keyframes sourceCardPass{0%{transform:scaleX(0);opacity:.7}100%{transform:scaleX(1);opacity:1}}
+.portfolio-home #seo-resources .link-approach>div:nth-child(1){border-left-color:#d99760}
+.portfolio-home #seo-resources .link-approach>div:nth-child(2){border-left-color:#83a382}
+.portfolio-home #seo-resources .link-approach>div:nth-child(3){border-left-color:#7299b0}
+@media(hover:hover) and (pointer:fine){
+  .portfolio-home #seo-resources .resource-link:hover{border-color:var(--source-accent);box-shadow:0 3px 9px #46372a0c}
+}
+@media(max-width:680px){
+  .portfolio-home #seo-resources .resources-grid{padding-left:9px;row-gap:6px;column-gap:0}
+  .portfolio-home #seo-resources .resources-grid::before,
+  .portfolio-home #seo-resources .resources-grid[data-flow-running="true"]::after{left:2px}
+  .portfolio-home #seo-resources .resource-link:nth-child(n)::before{left:-8px;right:auto;width:7px}
+}
+@media(prefers-reduced-motion:reduce){
+  .portfolio-home #seo-resources .resources-grid[data-flow-running="true"]::after,
+  .portfolio-home #seo-resources .resource-link[data-flow-active="true"]::after{display:none}
+  .portfolio-home #seo-resources .resource-link{transition:none}
 }
 </style>
 </head><body class="portfolio-home">
@@ -695,18 +755,77 @@
 })();
 </script>
 <script id="source-accent-motion">
-/* Play the decorative accent once when its panel enters the viewport. */
+/* One finite, decorative sequence. No automatic looping or changes to link behavior. */
 (() => {
   const panel = document.querySelector('#seo-resources .source-editorial');
-  if (!panel || !('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  panel.dataset.sourceMotion = 'ready';
-  const observer = new IntersectionObserver((entries) => {
-    if (entries.some(entry => entry.isIntersecting)) {
-      panel.dataset.sourceMotion = 'play';
-      observer.disconnect();
-    }
-  }, {threshold: 0.12});
-  observer.observe(panel);
+  if (!panel) return;
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (!reduce.matches && 'IntersectionObserver' in window) {
+    panel.dataset.sourceMotion = 'ready';
+    const observer = new IntersectionObserver((entries) => {
+      if (entries.some(entry => entry.isIntersecting)) {
+        panel.dataset.sourceMotion = 'play';
+        observer.disconnect();
+      }
+    }, {threshold: 0.12});
+    observer.observe(panel);
+  }
+  const disclosure = panel.querySelector('.resource-disclosure');
+  const grid = panel.querySelector('.resources-grid');
+  if (!disclosure || !grid) return;
+  const cards = Array.from(grid.querySelectorAll('.resource-link'));
+  const more = panel.querySelector('.source-read-more');
+  let active = null, timer = null;
+  const visible = () => cards.filter(card => !card.hidden && card.getClientRects().length > 0);
+  const stop = () => {
+    if (timer !== null) window.clearTimeout(timer);
+    timer = null;
+    if (active) active.removeAttribute('data-flow-active');
+    active = null;
+    grid.removeAttribute('data-flow-running');
+  };
+  const place = () => {
+    if (!active) return;
+    const r = active.getBoundingClientRect(), g = grid.getBoundingClientRect();
+    grid.style.setProperty('--flow-y', (r.top - g.top + r.height / 2) + 'px');
+    grid.style.setProperty('--flow-color', getComputedStyle(active).getPropertyValue('--source-accent').trim());
+  };
+  const start = list => {
+    stop();
+    if (reduce.matches || !disclosure.open || document.hidden || list.length === 0) return;
+    let index = 0;
+    const step = () => {
+      if (!disclosure.open || reduce.matches || document.hidden) {stop();return;}
+      if (active) active.removeAttribute('data-flow-active');
+      active = null;
+      if (index >= list.length) {stop();return;}
+      active = list[index++];
+      if (active.hidden || !active.getClientRects().length) {step();return;}
+      active.setAttribute('data-flow-active','true');
+      place();
+      grid.setAttribute('data-flow-running','true');
+      timer = window.setTimeout(step, 510);
+    };
+    step();
+  };
+  disclosure.addEventListener('toggle', () => {
+    if (!disclosure.open) {stop();return;}
+    window.requestAnimationFrame(() => start(visible()));
+  });
+  if (more) more.addEventListener('click', () => {
+    const before = visible();
+    window.requestAnimationFrame(() => {
+      const after = visible();
+      const added = after.filter(card => !before.includes(card));
+      if (added.length) start(added);
+      else stop();
+    });
+  }, true);
+  window.addEventListener('resize', place, {passive:true});
+  document.addEventListener('visibilitychange', () => {if (document.hidden) stop();});
+  const motionChange = () => {if (reduce.matches) stop();};
+  if (reduce.addEventListener) reduce.addEventListener('change', motionChange);
+  else if (reduce.addListener) reduce.addListener(motionChange);
 })();
 </script>
 </body></html>
