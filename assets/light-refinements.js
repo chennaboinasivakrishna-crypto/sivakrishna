@@ -29,3 +29,61 @@
     form.querySelectorAll('button[type=submit]').forEach(b=>b.disabled=false);
   }
 })();
+/* Progressive mobile-only compact views; restore all content at desktop widths. */
+(() => {
+  const mobile = window.matchMedia('(max-width: 680px)');
+  const skills = Array.from(document.querySelectorAll('#skills .skill-card')).map(card => ({
+    full: card.querySelector('.skill-full'),
+    short: card.querySelector('.skill-short'),
+    button: card.querySelector('.skill-read-more'),
+    heading: card.querySelector('h3')?.textContent || 'this service',
+    expanded: false
+  })).filter(item => item.full && item.short && item.button);
+  const source = document.querySelector('#seo-resources');
+  const links = source ? Array.from(source.querySelectorAll('.resources-grid .resource-link')) : [];
+  const descriptions = links.map(link => link.querySelector('.resource-detail')).filter(Boolean);
+  const sourceButton = source?.querySelector('.source-read-more');
+  const approach = source?.querySelector('.link-approach');
+  const policy = source?.querySelector('.resource-foot');
+  const sourceLimit = 3;
+  let sourcesExpanded = false;
+  const updateSkill = item => {
+    const compact = mobile.matches;
+    item.full.hidden = compact && !item.expanded;
+    item.short.hidden = !compact || item.expanded;
+    item.button.hidden = !compact;
+    item.button.setAttribute('aria-expanded', String(!compact || item.expanded));
+    item.button.setAttribute('aria-label', (item.expanded ? 'Read less about ' : 'Read more about ') + item.heading);
+    item.button.innerHTML = item.expanded ? 'Read less <span aria-hidden="true">−</span>' : 'Read more <span aria-hidden="true">+</span>';
+  };
+  const updateSources = () => {
+    if (!sourceButton || links.length <= sourceLimit) return;
+    const compact = mobile.matches;
+    const minimized = compact && !sourcesExpanded;
+    links.forEach((link, index) => {link.hidden = minimized && index >= sourceLimit;});
+    descriptions.forEach(description => {description.hidden = minimized;});
+    if (approach) approach.hidden = minimized;
+    if (policy) policy.hidden = minimized;
+    sourceButton.hidden = !compact;
+    sourceButton.setAttribute('aria-expanded', String(!minimized));
+    sourceButton.innerHTML = sourcesExpanded ? 'Show fewer sources <span aria-hidden="true">−</span>' : 'Show '+(links.length-sourceLimit)+' more sources <span aria-hidden="true">+</span>';
+  };
+  const keepVisible = button => {
+    const rect = button.getBoundingClientRect();
+    if (rect.top < 0 || rect.bottom > window.innerHeight) button.scrollIntoView({block:'nearest',behavior:'auto'});
+  };
+  skills.forEach(item => item.button.addEventListener('click', () => {
+    item.expanded = !item.expanded;
+    updateSkill(item);
+    if (!item.expanded) keepVisible(item.button);
+  }));
+  sourceButton?.addEventListener('click', () => {
+    sourcesExpanded = !sourcesExpanded;
+    updateSources();
+    if (!sourcesExpanded) keepVisible(sourceButton);
+  });
+  const sync = () => {skills.forEach(updateSkill);updateSources();};
+  if (mobile.addEventListener) mobile.addEventListener('change',sync);
+  else if (mobile.addListener) mobile.addListener(sync);
+  sync();
+})();

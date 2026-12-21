@@ -168,3 +168,49 @@
  .portfolio-home #seo-resources .source-summary-label{gap:7px}
 }
 @media(prefers-reduced-motion:reduce){.portfolio-home #seo-resources .resource-disclosure summary{transition:none}}
+
+/* Compact mobile disclosures. Desktop and no-script layouts retain every original detail. */
+.portfolio-home #skills .skill-full{display:contents}
+.portfolio-home #skills .skill-short[hidden],.portfolio-home #skills .skill-full[hidden],
+.portfolio-home #skills .skill-read-more[hidden],
+.portfolio-home #seo-resources .resource-link[hidden],.portfolio-home #seo-resources .resource-detail[hidden],
+.portfolio-home #seo-resources .link-approach[hidden],.portfolio-home #seo-resources .resource-foot[hidden],
+.portfolio-home #seo-resources .source-read-more[hidden]{display:none!important}
+@media(max-width:680px){
+ .portfolio-home #skills.section,.portfolio-home #seo-resources.section,.portfolio-home #insights.section{padding-top:29px;padding-bottom:29px}
+ .portfolio-home #skills .section-title,.portfolio-home #insights .section-title{margin-bottom:16px}
+ .portfolio-home #skills .skill-grid{gap:11px;align-items:stretch}
+ .portfolio-home #skills .skill-visual{aspect-ratio:16/10}
+ .portfolio-home #skills .skill-copy{padding:11px 11px 9px;gap:6px}
+ .portfolio-home #skills .skill-copy h3{font-size:clamp(.87rem,3.55vw,1rem);line-height:1.35}
+ .portfolio-home #skills .skill-copy .skill-short{font-size:.8rem;line-height:1.42;color:var(--muted)}
+ .portfolio-home #skills .skill-full:not([hidden]){display:flex;flex-direction:column;gap:9px}
+ .portfolio-home #skills .skill-full p{font-size:.83rem;line-height:1.55}
+ .portfolio-home #skills .skill-details{margin-top:2px;padding-top:9px;gap:5px}
+ .portfolio-home #skills .skill-read-more:not([hidden]){
+   display:flex;align-items:center;justify-content:space-between;gap:5px;min-height:44px;
+   width:100%;padding:6px 0 0;margin-top:auto;border:0;border-top:1px solid #e8e4da;background:transparent;
+   text-align:left;color:#176b60;font:750 .78rem/1.4 var(--body);cursor:pointer;
+ }
+ .portfolio-home #skills .skill-read-more span,.portfolio-home #seo-resources .source-read-more span{font-size:1.1rem;line-height:1;color:#176b60}
+ .portfolio-home #skills .skill-read-more:focus-visible,.portfolio-home #seo-resources .source-read-more:focus-visible{outline:2px solid #ac7850;outline-offset:3px;border-radius:3px}
+ .portfolio-home #seo-resources .resource-link{min-height:58px;grid-template-columns:30px minmax(0,1fr) 13px;padding:10px 9px;gap:8px}
+ .portfolio-home #seo-resources .resource-icon{width:30px;height:30px;border-radius:7px;font-size:.55rem}
+ .portfolio-home #seo-resources .resource-title{font-size:.85rem;line-height:1.3}
+ .portfolio-home #seo-resources .resource-domain{font-size:.67rem;line-height:1.34;margin-top:3px}
+ .portfolio-home #seo-resources .resource-detail{font-size:.77rem;line-height:1.45}
+ .portfolio-home #seo-resources .source-read-more:not([hidden]){
+   display:flex;align-items:center;justify-content:space-between;gap:8px;
+   min-height:45px;margin:10px 0 0;width:100%;padding:9px 12px;
+   border:1px solid #c9b79a;border-radius:8px;color:#173b38;background:#f1e5d1;
+   font:750 .8rem/1.4 var(--body);text-align:left;cursor:pointer;
+ }
+ .portfolio-home #insights .blog-all{margin-top:14px}
+ .portfolio-home #insights .blog-all .btn{min-height:44px}
+}
+@media(max-width:349px){
+ .portfolio-home #skills .skill-copy{padding:9px 8px 7px}
+ .portfolio-home #skills .skill-grid{gap:8px}
+ .portfolio-home #skills .skill-copy h3{font-size:.84rem}
+ .portfolio-home #skills .skill-copy .skill-short{font-size:.75rem}
+}
