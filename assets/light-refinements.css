@@ -1,0 +1,89 @@
+/* Light homepage refinements — preserve original palette, portrait, media and routes. */
+.portfolio-home #home.profile-hero .profile-portrait{
+  border-color:#fffdf7;box-shadow:0 13px 32px #263e3022,0 2px 6px #263e3012;
+}
+.portfolio-home #home.profile-hero .hero-copy{min-width:0}
+.portfolio-home #home.profile-hero .actions .btn{border-radius:9px}
+.portfolio-home #search .expert-grid{position:relative;isolation:isolate}
+.portfolio-home #search .expert-grid::before{
+  content:"";position:absolute;z-index:-1;top:28px;left:5%;right:5%;height:1px;background:#bacbbf;
+}
+.portfolio-home #search .expert-card{border-color:#d0d5ca;border-radius:13px;box-shadow:0 3px 10px #192b3009}
+.portfolio-home #search .expert-card::before{content:"";display:block;height:3px;background:#6a9888;flex-shrink:0}
+.portfolio-home #search .expert-aeo::before{background:#8da6b0}
+.portfolio-home #search .expert-geo::before{background:#c4a37d}
+.portfolio-home #search .search-foot{display:flex;justify-content:space-between;align-items:baseline;gap:18px;margin-top:15px}
+.portfolio-home #search .search-foot .search-note{margin:0}
+.portfolio-home #search .search-foot .text-link{font-size:.82rem;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center}
+.portfolio-home #skills .skill-card{border-color:#c9c5b9;border-radius:13px;box-shadow:0 3px 13px #302b2310}
+.portfolio-home #skills .skill-visual{border-bottom:1px solid #e7e3d8}
+.portfolio-home #skills .skill-details{border-color:#e0e0d6}
+.portfolio-home #work .work-card{border-color:#c9c5b9}
+.portfolio-home #work .work-swipe-arrow,.portfolio-home #work .reel-arrow{
+  width:44px;height:44px;display:grid;place-items:center;border:1px solid #c7cbbf;border-radius:9px;
+  background:#fff;color:var(--teal);font-size:1.25rem;line-height:1;cursor:pointer;flex:none;
+}
+.portfolio-home #work .reel-arrow:disabled{opacity:.4;cursor:default}
+.portfolio-home #work .reel-arrow:focus-visible{outline:2px solid #b96931;outline-offset:2px}
+.portfolio-home #work .reel-nav:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 10px;font-size:.8rem;color:var(--muted)}
+.portfolio-home #work .reel-nav .reel-arrows{display:flex;gap:6px}
+.portfolio-home #work .reel-nav[hidden]{display:none}
+.portfolio-home #work .reel-grid{scroll-snap-type:x mandatory}
+.portfolio-home #insights .blog-card{border-color:#c9c5b9;border-radius:13px;overflow:hidden;box-shadow:0 3px 13px #302b230b}
+.portfolio-home #insights .blog-cover{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.portfolio-home #insights .blog-meta{color:#315e54;font-weight:700;letter-spacing:.035em;font-size:.7rem}
+.portfolio-home #seo-resources .section-title{margin-bottom:24px}
+.portfolio-home .resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.portfolio-home .resource-card{
+  display:flex;flex-direction:column;gap:9px;min-width:0;padding:19px 20px 21px;border:1px solid #c9c5b9;
+  background:#fffdf9;border-radius:12px;transition:transform .2s,border-color .2s,box-shadow .2s;
+}
+.portfolio-home .resource-top{display:flex;justify-content:space-between;align-items:start;gap:6px;color:#426e61;font-size:.72rem;font-weight:700;line-height:1.4}
+.portfolio-home .resource-arrow{display:grid;place-items:center;width:30px;height:30px;flex:0 0 30px;font-size:1rem;border-radius:50%;background:#e7ede4;color:#176b60}
+.portfolio-home .resource-card h3{font-size:1.04rem;line-height:1.35;letter-spacing:-.025em}
+.portfolio-home .resource-card p{font-size:.86rem;line-height:1.55}
+.portfolio-home #contact .project-brief{grid-column:1/-1;border-top:1px solid #bdcec3;padding-top:12px;min-width:0}
+.portfolio-home #contact .project-brief summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;list-style:none;color:var(--teal);font-weight:750;cursor:pointer}
+.portfolio-home #contact .project-brief summary::-webkit-details-marker{display:none}
+.portfolio-home #contact .brief-toggle{display:grid;place-items:center;border:1px solid #b9c9bb;border-radius:50%;width:31px;height:31px;flex:none;font-size:1.15rem;line-height:1;transition:transform .2s}
+.portfolio-home #contact .project-brief[open] .brief-toggle{transform:rotate(45deg)}
+.portfolio-home #contact .project-brief>p{font-size:.84rem;line-height:1.55;margin:2px 0 16px;max-width:680px}
+.portfolio-home #contact .brief-form{display:grid;gap:13px;max-width:720px}
+.portfolio-home #contact .brief-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.portfolio-home #contact .brief-form label{display:grid;gap:5px;font-size:.83rem;font-weight:650;min-width:0}
+.portfolio-home #contact .brief-form :is(input,select,textarea){font:400 1rem/1.45 var(--body);color:var(--text);width:100%;min-width:0;padding:11px 12px;border:1px solid #aebfb4;border-radius:7px;background:#fffdfa;min-height:44px}
+.portfolio-home #contact .brief-form textarea{resize:vertical}
+.portfolio-home #contact .brief-form :is(input,select,textarea,button):focus-visible,.portfolio-home #contact summary:focus-visible{outline:2px solid #b96931;outline-offset:2px}
+.portfolio-home #contact .brief-actions{display:flex;gap:9px;flex-wrap:wrap}
+.portfolio-home #contact .brief-actions button{cursor:pointer;min-height:44px}
+.portfolio-home #contact .brief-actions button:disabled{opacity:.5;cursor:default}
+.portfolio-home #contact .brief-feedback:empty{display:none}
+.portfolio-home #contact .brief-feedback{font-size:.83rem}
+@media(hover:hover) and (pointer:fine){
+ .portfolio-home .resource-card:hover{transform:translateY(-3px);border-color:#9dac9d;box-shadow:0 8px 22px #192b3010}
+ .portfolio-home #work .work-swipe-arrow:not(:disabled):hover,.portfolio-home #work .reel-arrow:not(:disabled):hover{background:#e8eee7}
+}
+@media(max-width:950px){.portfolio-home .resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){
+ .portfolio-home #home.profile-hero .profile-portrait{box-shadow:0 6px 17px #263e3023;border-radius:12px}
+ .portfolio-home #home.profile-hero .actions .btn{min-height:48px}
+ .portfolio-home #search .expert-grid::before{top:3%;bottom:3%;left:22px;right:auto;width:1px;height:auto}
+ .portfolio-home #search .search-foot{display:block;margin-top:12px}
+ .portfolio-home #search .search-foot .text-link{white-space:normal;margin-top:3px}
+ .portfolio-home #search .expert-card{border-radius:12px}
+ .portfolio-home #skills .skill-grid{gap:11px}
+ .portfolio-home #skills .skill-card{border-radius:11px}
+ .portfolio-home #seo-resources .resource-grid{gap:10px}
+ .portfolio-home .resource-card{padding:13px 12px 14px;gap:7px}
+ .portfolio-home .resource-top{font-size:.66rem}
+ .portfolio-home .resource-arrow{width:25px;height:25px;flex-basis:25px;font-size:.9rem}
+ .portfolio-home .resource-card h3{font-size:.9rem}
+ .portfolio-home .resource-card p{font-size:.78rem;line-height:1.48}
+ .portfolio-home #contact .contact-panel{gap:17px}
+ .portfolio-home #contact .brief-fields{grid-template-columns:1fr}
+ .portfolio-home #contact .brief-actions .btn{flex:1}
+}
+@media(max-width:359px){.portfolio-home #seo-resources .resource-grid{grid-template-columns:1fr}.portfolio-home .resource-card p{font-size:.86rem}}
+@media(prefers-reduced-motion:reduce){.portfolio-home *,.portfolio-home *::before,.portfolio-home *::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+.portfolio-home #work .reel-swipe-hint[hidden]{display:none!important}
