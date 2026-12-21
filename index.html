@@ -23,6 +23,99 @@
 <script src="/assets/navigation.js?v=about-compact-20261219" defer></script>
 <link rel="stylesheet" href="/assets/light-refinements.css?v=contact-compact-20261221">
 <script src="/assets/light-refinements.js?v=mobile-compact-20261221" defer></script>
+<style id="search-card-design">
+/* Search expertise section only: approved layered-card reference, responsive disclosure. */
+.portfolio-home #search.brand-expertise{
+  padding-top:52px;padding-bottom:46px;
+  background:radial-gradient(ellipse at 75% 8%,#e5ece1 0,transparent 52%);
+  border-radius:0 0 18px 18px;
+}
+.portfolio-home #search .brand-section-head{margin-bottom:34px}
+.portfolio-home #search .expert-grid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px;
+  position:relative;isolation:isolate;align-items:stretch;
+}
+.portfolio-home #search .expert-grid::before{
+  content:"";position:absolute;height:1px;width:auto;left:16%;right:16%;top:43px;bottom:auto;
+  background:#abb8ab;z-index:-1;
+}
+.portfolio-home #search .expert-card{
+  --expert-accent:#21665a;--expert-pale:#e2ece3;--expert-rim:#b8c9ba;--expert-shade:#c8d9ce;
+  position:relative;overflow:visible;min-width:0;border:1px solid var(--expert-rim);
+  border-radius:17px;padding:20px 18px 19px;
+  background:linear-gradient(155deg,var(--expert-pale),#fffefa 63%);
+  box-shadow:0 7px 18px #203a2710;display:flex;flex-direction:column;
+}
+.portfolio-home #search .expert-aeo{--expert-accent:#3e6577;--expert-pale:#e5ebf0;--expert-rim:#bbc9cf;--expert-shade:#cbd9e1}
+.portfolio-home #search .expert-geo{--expert-accent:#8c6035;--expert-pale:#f1e7d7;--expert-rim:#d6c1a6;--expert-shade:#e3d0b5}
+.portfolio-home #search .expert-card::before{content:none;display:none}
+.portfolio-home #search .expert-card:not(:last-child)::after{
+  content:"";position:absolute;right:-16px;top:37px;width:12px;height:12px;
+  border:3px solid #f6f3ed;border-radius:50%;background:var(--expert-accent);
+  box-sizing:border-box;pointer-events:none;
+}
+.portfolio-home #search .expert-identity{padding:0 0 17px;gap:12px;min-height:64px;align-items:center}
+.portfolio-home #search .expert-identity h3{font-size:2.25rem;font-weight:800;letter-spacing:-.065em;color:var(--expert-accent)}
+.portfolio-home #search .expert-identity p{font-size:.82rem;line-height:1.35;max-width:159px;min-width:0;font-weight:700}
+.portfolio-home #search .expert-demo{
+  height:auto;min-height:164px;margin:0;padding:14px 12px 12px;position:relative;
+  border:1px solid var(--expert-rim);border-radius:12px;
+  background:linear-gradient(130deg,var(--expert-shade),var(--expert-pale));
+  box-shadow:inset 0 3px 0 #ffffffa3,0 3px 8px #192d2110;
+  color:var(--expert-accent);gap:8px;
+}
+.portfolio-home #search .expert-demo::before{content:"";width:27px;height:3px;position:absolute;top:6px;right:10px;border-radius:9px;background:var(--expert-rim)}
+.portfolio-home #search .demo-query,.portfolio-home #search .demo-question,.portfolio-home #search .demo-result,.portfolio-home #search .demo-answer{
+  border:1px solid var(--expert-rim);border-radius:7px;background:#fff;padding:9px 10px;
+  box-shadow:0 3px 8px #1b2e2610;color:#243f37;
+}
+.portfolio-home #search .demo-result strong,.portfolio-home #search .demo-answer strong{color:var(--expert-accent);font-size:.77rem}
+.portfolio-home #search .demo-search{border-color:var(--expert-accent)}
+.portfolio-home #search .demo-search::after{background:var(--expert-accent)}
+.portfolio-home #search .demo-line{background:var(--expert-shade);height:3px}
+.portfolio-home #search .demo-sources span{background:#fffaf3;color:var(--expert-accent);border:1px solid var(--expert-rim);border-radius:5px;padding:6px 7px;font-size:.65rem}
+.portfolio-home #search .expert-content{padding:0;gap:0;flex:1}
+.portfolio-home #search .expert-content>p{font-size:.875rem;line-height:1.65;margin:17px 0 16px;color:#455651}
+.portfolio-home #search .expert-content ul{border-color:var(--expert-rim);gap:8px;padding:14px 0 0}
+.portfolio-home #search .expert-content li{font-size:.8rem;color:#344b43;align-items:flex-start;line-height:1.45}
+.portfolio-home #search .expert-content li::before{background:var(--expert-accent);align-self:flex-start;margin-top:.42em}
+.portfolio-home #search .search-foot{padding-top:5px;margin-top:16px}
+.portfolio-home #search .search-foot .text-link{text-decoration:underline;text-underline-offset:4px;color:#17655b}
+.portfolio-home #search .expert-detail-toggle{display:none}
+.portfolio-home #search .expert-card [hidden]{display:none!important}
+@media(hover:hover) and (pointer:fine){
+  .portfolio-home #search .expert-card:hover{transform:translateY(-3px);box-shadow:0 11px 25px #203a271b}
+}
+@media(max-width:860px){
+  .portfolio-home #search.brand-expertise{padding-top:34px;padding-bottom:30px}
+  .portfolio-home #search .brand-section-head{margin-bottom:21px}
+  .portfolio-home #search .brand-section-head p{font-size:.9rem;line-height:1.6;margin-top:10px}
+  .portfolio-home #search .expert-grid{grid-template-columns:minmax(0,1fr);gap:13px}
+  .portfolio-home #search .expert-grid::before{top:30px;bottom:30px;left:21px;right:auto;height:auto;width:1px}
+  .portfolio-home #search .expert-card{border-radius:13px;padding:15px;box-shadow:0 3px 10px #263d2e0c}
+  .portfolio-home #search .expert-card:not(:last-child)::after{content:none}
+  .portfolio-home #search .expert-identity{min-height:0;padding-bottom:10px;gap:11px}
+  .portfolio-home #search .expert-identity h3{font-size:1.85rem}
+  .portfolio-home #search .expert-identity p{font-size:.81rem;max-width:none;flex:1}
+  .portfolio-home #search .expert-demo{min-height:138px;margin:4px 0 12px;padding:12px}
+  .portfolio-home #search .expert-content>p{margin:0;font-size:.85rem;line-height:1.57}
+  .portfolio-home #search .expert-content ul{padding-top:12px;margin-top:13px;gap:7px}
+  .portfolio-home #search .expert-content li{font-size:.79rem}
+  .portfolio-home #search .expert-detail-toggle:not([hidden]){
+    display:flex;align-items:center;justify-content:space-between;text-align:left;gap:8px;
+    background:transparent;color:var(--expert-accent);border:0;border-top:1px solid var(--expert-rim);
+    margin-top:12px;padding:8px 0 0;min-height:44px;width:100%;font-size:.8rem;font-weight:700;cursor:pointer;
+  }
+  .portfolio-home #search .expert-detail-toggle::after{content:"+";font-size:1.2rem;line-height:1}
+  .portfolio-home #search .expert-detail-toggle[aria-expanded=true]::after{content:"−"}
+  .portfolio-home #search .expert-detail-toggle:focus-visible{outline:2px solid var(--expert-accent);outline-offset:3px}
+  .portfolio-home #search .expert-card:hover{transform:none}
+  .portfolio-home #search .search-foot{display:block;margin-top:12px;padding-top:0}
+  .portfolio-home #search .search-foot .search-note{font-size:.76rem}
+  .portfolio-home #search .search-foot .text-link{font-size:.81rem}
+}
+@media(prefers-reduced-motion:reduce){.portfolio-home #search .expert-card{transition:none;transform:none!important}}
+</style>
 </head><body class="portfolio-home">
 <a class="skip-link" href="#home">Skip to content</a>
 <header class="header"><a class="logo" href="/" aria-label="Siva Krishna home">SK<span>.</span></a><button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden><span class="nav-toggle-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>Menu</span></button><nav id="site-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#search">Expertise</a><a href="#work">Work</a><a href="#process">Process</a><a class="blog-nav" href="/blog/index.html">Blog</a><a class="nav-button" href="#contact">Let's talk ↗</a></nav></header>
@@ -419,4 +512,50 @@
 </details>
 </div></section>
 </main><footer class="footer wrap"><a class="logo" href="/">SK<span>.</span></a><p>Strategy with purpose. Creative with meaning. Growth with direction.</p><a href="#seo-resources">SEO SOURCES</a><a href="#home">BACK TO TOP ↑</a><small>© 2026 CH. SIVA KRISHNA</small></footer>
+<script id="search-card-controls">
+/* All content is present without JavaScript. Only the compact layout collapses details. */
+(() => {
+  const search = document.querySelector('#search');
+  if (!search) return;
+  const compact = window.matchMedia('(max-width: 860px)');
+  const items = Array.from(search.querySelectorAll('.expert-card')).map((card, i) => {
+    const example = card.querySelector('.expert-demo');
+    const points = card.querySelector('.expert-content ul');
+    const heading = card.querySelector('.expert-identity h3');
+    if (!example || !points || !heading) return null;
+    example.id = 'expert-example-' + i;
+    points.id = 'expert-points-' + i;
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'expert-detail-toggle';
+    button.hidden = true;
+    button.setAttribute('aria-controls', example.id + ' ' + points.id);
+    card.append(button);
+    return { example, points, button, heading: heading.textContent.trim(), expanded: false };
+  }).filter(Boolean);
+  const sync = item => {
+    const minimized = compact.matches && !item.expanded;
+    item.example.hidden = minimized;
+    item.points.hidden = minimized;
+    item.button.hidden = !compact.matches;
+    item.button.textContent = minimized ? 'View example & details' : 'Hide example & details';
+    item.button.setAttribute('aria-expanded', String(!minimized));
+    item.button.setAttribute('aria-label', (minimized ? 'View example and details for ' : 'Hide example and details for ') + item.heading);
+  };
+  items.forEach(item => {
+    item.button.addEventListener('click', () => {
+      item.expanded = !item.expanded;
+      sync(item);
+      if (!item.expanded) {
+        const rect = item.button.getBoundingClientRect();
+        if (rect.top < 0 || rect.bottom > window.innerHeight) item.button.scrollIntoView({block:'nearest',behavior:'auto'});
+      }
+    });
+    sync(item);
+  });
+  const refresh = () => items.forEach(sync);
+  if (compact.addEventListener) compact.addEventListener('change', refresh);
+  else if (compact.addListener) compact.addListener(refresh);
+})();
+</script>
 </body></html>
