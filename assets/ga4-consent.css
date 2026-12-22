@@ -1,0 +1,14 @@
+/* Optional analytics preferences, consistent with the portfolio palette. */
+.ga4-consent[hidden]{display:none!important}
+.ga4-consent{position:fixed;z-index:900;bottom:18px;left:18px;right:18px;max-width:850px;margin:0 auto;display:flex;align-items:center;gap:18px;justify-content:space-between;padding:16px 20px;border:1px solid #c0d0c5;border-radius:12px;background:#fffefa;color:#192b30;box-shadow:0 6px 26px #192b3020;font-family:var(--body,Arial,sans-serif)}
+.ga4-consent-copy{min-width:0}
+.ga4-consent-copy strong{display:block;color:#192b30;font-size:.92rem;font-weight:750;margin-bottom:4px}
+.ga4-consent-copy p{font-size:.82rem;line-height:1.5;color:#53635f;margin:0}
+.ga4-consent-actions{display:flex;gap:8px;flex-shrink:0;flex-wrap:wrap}
+.ga4-consent-button{min-height:42px;padding:7px 13px;border:1px solid #176b60;border-radius:7px;background:#f7f5f0;color:#176b60;font:inherit;font-weight:700;font-size:.82rem;cursor:pointer}
+.ga4-consent-button:hover{background:#e8eee7}
+.ga4-preferences{max-width:1200px;padding:0 36px 18px;margin:0 auto;display:flex;justify-content:flex-end}
+.ga4-preferences-button{background:none;border:0;padding:6px 0;color:#176b60;font:inherit;font-size:.75rem;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.ga4-consent-button:focus-visible,.ga4-preferences-button:focus-visible{outline:3px solid #b96931;outline-offset:3px}
+@media(max-width:640px){.ga4-consent{left:12px;right:12px;bottom:12px;align-items:stretch;flex-direction:column;gap:11px;padding:14px}.ga4-consent-actions{width:100%}.ga4-consent-button{flex:1}.ga4-preferences{padding:0 20px 15px}}
+@media(prefers-reduced-motion:reduce){.ga4-consent *{scroll-behavior:auto}}
