@@ -19,3 +19,7 @@
  .blog-grid .blog-card>a{grid-template-columns:29% minmax(0,1fr);gap:9px;padding:9px}
  .blog-grid .blog-card h3{font-size:.9rem}
 }
+
+/* Four article index cards form two balanced columns on desktop; home keeps three latest stories. */
+@media(min-width:681px){.blog-index-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.article-body h3{font:700 1.08rem/1.45 var(--display);margin:21px 0 8px;color:var(--text)}
